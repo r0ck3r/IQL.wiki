@@ -1,57 +1,57 @@
-## <font face="Arial, sans-serif">_**Преимущества**_</font>
+## <font face="Arial, sans-serif">_**Преимущества**_
 
-1.  <font face="Calibri, sans-serif">Исключение синтаксических ошибок при составлении запроса</font>
+1.  Исключение синтаксических ошибок при составлении запроса
 
-2.  <font face="Calibri, sans-serif">Запросы INSERT и UPDATE в SQL, несмотря на схожесть операций, имеют абсолютно разный вид</font>
+2.  Запросы INSERT и UPDATE в SQL, несмотря на схожесть операций, имеют абсолютно разный вид
 
-3.  <font face="Calibri, sans-serif">Упрощение работы с входными данными - не нужно использовать методы setString(), setInt() и другие методы ввода данных из PreparedStatment, достаточно просто ввести соотвествующие переменные</font>
+3.  Упрощение работы с входными данными - не нужно использовать методы setString(), setInt() и другие методы ввода данных из PreparedStatment, достаточно просто ввести соотвествующие переменные
 
-4.  <font face="Calibri, sans-serif">Операция UPSERT, которая вставит, либо обновит запись если указан WHERE</font>
+4.  Операция UPSERT, которая вставит, либо обновит запись если указан WHERE
 
-5.  <font face="Calibri, sans-serif">Генерация исключения, если DELETE или UPDATE выполняются без WHERE</font>
+5.  Генерация исключения, если DELETE или UPDATE выполняются без WHERE
 
-6.  <font face="Calibri, sans-serif">Возможность дополнительной обработки строк перед вставкой (при помощи специального функционального интерфейса)</font>
+6.  Возможность дополнительной обработки строк перед вставкой (при помощи специального функционального интерфейса)
 
-7.  <font face="Calibri, sans-serif">Подстветка синтаксиса при использовании IDE (чего, обычно, лишена прямая запись SQL-запросов)</font>
+7.  Подстветка синтаксиса при использовании IDE (чего, обычно, лишена прямая запись SQL-запросов)
 
-8.  <font face="Calibri, sans-serif">Автоматический парсинг даты из числа int, из строки String, либо из объекта Date</font>
+8.  Автоматический парсинг даты из числа int, из строки String, либо из объекта Date
 
-9.  <font face="Calibri, sans-serif">Порядок команд не имеет значения, например GROUP BY можно указать после LIMIT, WHERE после ORDER BY, а JOIN перед SELECT</font>
+9.  Порядок команд не имеет значения, например GROUP BY можно указать после LIMIT, WHERE после ORDER BY, а JOIN перед SELECT
 
-10.  <font face="Calibri, sans-serif">Каждый запрос начинается с ввода таблиц, например для запроса SELECT сначала добавляются необходимые таблицы методом addTable(), тоже самое нужно сделать и для запросов UPDATE, INSERT, DELETE</font>
+10.  Каждый запрос начинается с ввода таблиц, например для запроса SELECT сначала добавляются необходимые таблицы методом addTable(), тоже самое нужно сделать и для запросов UPDATE, INSERT, DELETE
 
-11.  <font face="Calibri, sans-serif">Может вернуть сгенерированный SQL-код, в отличие от PreparedStatement</font>
+11.  Может вернуть сгенерированный SQL-код, в отличие от PreparedStatement
 
-12.  <font face="Calibri, sans-serif">Упрощение многострочной вставки данных - не нужно конкатенировать запросы - достаточно просто вызывать метод insert() для каждой новой строки</font>
+12.  Упрощение многострочной вставки данных - не нужно конкатенировать запросы - достаточно просто вызывать метод insert() для каждой новой строки
 
-## <font face="Arial, sans-serif">_**Встроенные константы**_</font>
+## <font face="Arial, sans-serif">_**Встроенные константы**_
 
-### <font face="Arial, sans-serif">**Операции сравнения WHERE:**</font>
+### <font face="Arial, sans-serif">**Операции сравнения WHERE:**
 
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**EQUAL** _</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"="**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**NOT**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">_</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**EQUAL**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"!="**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**MORE**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**">"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**MORENEQUAL**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**">="**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LESSNEQUAL**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"<="**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LESS**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"<"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**ISNULL**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"isnull"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**ISNTNULL**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"isntnull"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LIKE**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"like"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
+<font color="#660e7a">_**EQUAL** _= **"="**;  
+<font color="#660e7a">_**NOT**__<font color="#660e7a">_**EQUAL**_<font color="#000000"> = **"!="**;  
+<font color="#660e7a">_**MORE**_<font color="#000000"> = **">"**;  
+<font color="#660e7a">_**MORENEQUAL**_<font color="#000000"> = **">="**;  
+<font color="#660e7a">_**LESSNEQUAL**_<font color="#000000"> = **"<="**;  
+<font color="#660e7a">_**LESS**_<font color="#000000"> = **"<"**;  
+<font color="#660e7a">_**ISNULL**_<font color="#000000"> = **"isnull"**;  
+<font color="#660e7a">_**ISNTNULL**_<font color="#000000"> = **"isntnull"**;  
+<font color="#660e7a">_**LIKE**_<font color="#000000"> = **"like"**;  
 
-<font face="Arial, sans-serif">**Направления для JOIN:**</font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**JOIN**_</font></font><font face="Arial, sans-serif">**_**</font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**FULL**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"full"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**JOIN**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">_</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LEFT**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"left"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**JOIN**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">_</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**RIGHT**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"right"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
+<font face="Arial, sans-serif">**Направления для JOIN:**  
+<font color="#660e7a">_**JOIN**_<font face="Arial, sans-serif">**_**<font color="#660e7a">_**FULL**_= **"full"**;  
+<font color="#660e7a">_**JOIN**__<font color="#660e7a">_**LEFT**_<font color="#000000"> = **"left"**;  
+<font color="#660e7a">_**JOIN**__<font color="#660e7a">_**RIGHT**_<font color="#000000"> = **"right"**;  
 
-<font face="Arial, sans-serif">**Типы JOIN:**</font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**JOIN**_</font></font><font face="Arial, sans-serif">**_**</font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**OUTER**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"outer"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**JOIN**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">_</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**INNER**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"inner"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
+<font face="Arial, sans-serif">**Типы JOIN:**  
+<font color="#660e7a">_**JOIN**_<font face="Arial, sans-serif">**_**<font color="#660e7a">_**OUTER**_= **"outer"**;  
+<font color="#660e7a">_**JOIN**__<font color="#660e7a">_**INNER**_<font color="#000000"> = **"inner"**;  
 
-<font face="Arial, sans-serif">**Направления сортировки:**</font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**ASC**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"asc"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>  
-<font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**DESC**_</font></font><font color="#000000"> <font face="DejaVu Sans Mono, serif">=</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"desc"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">;</font></font>
+<font face="Arial, sans-serif">**Направления сортировки:**  
+<font color="#660e7a">_**ASC**_= **"asc"**;  
+<font color="#660e7a">_**DESC**_<font color="#000000"> = **"desc"**;
 
-## <font face="Arial, sans-serif">_**Типы данных в запросах**_</font>
+## <font face="Arial, sans-serif">_**Типы данных в запросах**_
 
 <table width="1375" cellspacing="0" cellpadding="7"><colgroup><col width="69"> <col width="215"> <col width="1047"></colgroup>
 
@@ -61,19 +61,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Arial, sans-serif">**Тип IQL**</font>
+<font face="Arial, sans-serif">**Тип IQL**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Arial, sans-serif">**Тип при создании таблицы**</font>
+<font face="Arial, sans-serif">**Тип при создании таблицы**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Arial, sans-serif">**Тип при вставке в запрос**</font>
+<font face="Arial, sans-serif">**Тип при вставке в запрос**
 
 </td>
 
@@ -83,19 +83,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Calibri, sans-serif">**%s**</font>
+**%s**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Calibri, sans-serif">VARCHAR(255)</font>
+VARCHAR(255)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Calibri, sans-serif">String, дополнительно обрабатываемый перед вставкой при помощи функционального интерфейса StringFilter, заданного статическим методом setStringFilte()</font>
+String, дополнительно обрабатываемый перед вставкой при помощи функционального интерфейса StringFilter, заданного статическим методом setStringFilte()
 
 </td>
 
@@ -105,19 +105,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Calibri, sans-serif">**%v**</font>
+**%v**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Calibri, sans-serif">VARCHAR(255)</font>
+VARCHAR(255)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Calibri, sans-serif">String без дополнительной обработки (Только экранирование символа одинарной кавычки)</font>
+String без дополнительной обработки (Только экранирование символа одинарной кавычки)
 
 </td>
 
@@ -127,19 +127,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Calibri, sans-serif">**%t**</font>
+**%t**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Calibri, sans-serif">TEXT</font>
+TEXT
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Calibri, sans-serif">String, с дополнительной обработкой перед вставкой при помощи функционального интерфейса StringFilter, указанного статическим методом setTextFilter()</font>
+String, с дополнительной обработкой перед вставкой при помощи функционального интерфейса StringFilter, указанного статическим методом setTextFilter()
 
 </td>
 
@@ -149,19 +149,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Calibri, sans-serif">**%i**</font>
+**%i**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Calibri, sans-serif">INTEGER</font>
+INTEGER
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Calibri, sans-serif">int, без дополнительных обработок</font>
+int, без дополнительных обработок
 
 </td>
 
@@ -171,19 +171,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Calibri, sans-serif">**%d**</font>
+**%d**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Calibri, sans-serif">INTEGER</font>
+INTEGER
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Calibri, sans-serif">int, Date, либо String. В последнем случае String будет обработан при помощи SimpleDateFormat и форматирующей строки, заданной статическим методом</font> <font color="#000000"><font face="DejaVu Sans Mono, serif">setDateFormat()</font></font>
+int, Date, либо String. В последнем случае String будет обработан при помощи SimpleDateFormat и форматирующей строки, заданной статическим методом setDateFormat()
 
 </td>
 
@@ -193,19 +193,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Calibri, sans-serif">**%b**</font>
+**%b**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Calibri, sans-serif">BOOL</font>
+BOOL
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Calibri, sans-serif">boolean, либо String</font>
+boolean, либо String
 
 </td>
 
@@ -215,15 +215,15 @@
 
 </table>
 
-## <font face="Arial, sans-serif">_**Методы и интерфейсы**_</font>
+## <font face="Arial, sans-serif">_**Методы и интерфейсы**_
 
-### <font face="Arial, sans-serif">**Интерфейс StringFilter**</font>
+### <font face="Arial, sans-serif">**Интерфейс StringFilter**
 
-<font face="Calibri, sans-serif">Это функциональный интерфейс, который служит для обработки строк. Его метод:</font>
+Это функциональный интерфейс, который служит для обработки строк. Его метод:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">String filter(String in);</font></font>
+String filter(String in);
 
-### <font face="Arial, sans-serif">**Методы:**</font>
+### <font face="Arial, sans-serif">**Методы:**
 
 <table width="1414" cellspacing="0" cellpadding="7"><colgroup><col width="745"> <col width="639"></colgroup>
 
@@ -233,13 +233,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font face="Arial, sans-serif">**Метод**</font>
+<font face="Arial, sans-serif">**Метод**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Arial, sans-serif">**Описание**</font>
+<font face="Arial, sans-serif">**Описание**
 
 </td>
 
@@ -249,13 +249,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000080"><font face="Calibri, sans-serif">**static void** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**setStringFilter(StringFilter sf)**</font></font>
+**static void** **setStringFilter(StringFilter sf)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Устанавливает дополнительную фильтрацию для строки типа %s перед вставкой в запрос</font>
+Устанавливает дополнительную фильтрацию для строки типа %s перед вставкой в запрос
 
 </td>
 
@@ -265,13 +265,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000080"><font face="Calibri, sans-serif">**static void** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**setTextFilter(StringFilter sf)**</font></font>
+**static void** **setTextFilter(StringFilter sf)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Устанавливает дополнительную фильтрацию для строки типа %t перед вставкой в запрос</font>
+Устанавливает дополнительную фильтрацию для строки типа %t перед вставкой в запрос
 
 </td>
 
@@ -281,13 +281,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000080"><font face="Calibri, sans-serif">**static void** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**setDateFormat(String format)**</font></font>
+**static void** **setDateFormat(String format)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Формат парсинга даты, указываемый для SimpleDateFormat, который будет использован, если вставляемые данные типа %d имеют тип String. По умолчанию dd.MM.yyyy</font>
+Формат парсинга даты, указываемый для SimpleDateFormat, который будет использован, если вставляемые данные типа %d имеют тип String. По умолчанию dd.MM.yyyy
 
 </td>
 
@@ -297,13 +297,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000080"><font face="Calibri, sans-serif">**void** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**reset()**</font></font>
+**void** **reset()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Сбрасывает IQL в исходное состояние (Кроме соединения)</font>
+Сбрасывает IQL в исходное состояние (Кроме соединения)
 
 </td>
 
@@ -313,13 +313,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL setConnection(Connection con)**</font></font>
+<font color="#000000">**IQL setConnection(Connection con)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Устанавливает соединение с БД</font>
+Устанавливает соединение с БД
 
 </td>
 
@@ -329,13 +329,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL addTable(String... tables)**</font></font>
+<font color="#000000">**IQL addTable(String... tables)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Добавление таблиц в запрос. Этот метод должен вызываться первым для всех запросов, кроме createTable()</font>
+Добавление таблиц в запрос. Этот метод должен вызываться первым для всех запросов, кроме createTable()
 
 </td>
 
@@ -345,13 +345,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL setTable(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**index)**</font></font>
+<font color="#000000">**IQL setTable(int index)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Устанавливает активную таблицу. Действует на select(), where(), whereId(), groupBy(), orderBy()</font>
+Устанавливает активную таблицу. Действует на select(), where(), whereId(), groupBy(), orderBy()
 
 </td>
 
@@ -361,13 +361,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL setInsertRows(String... rows)**</font></font>
+<font color="#000000">**IQL setInsertRows(String... rows)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Устанавливает столбцы для вставки данных.</font> <font face="Calibri, sans-serif">**Имена столбцов должны указываться с типом данных**</font>
+Устанавливает столбцы для вставки данных. **Имена столбцов должны указываться с типом данных**
 
 </td>
 
@@ -377,13 +377,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL insert(Object... data)**</font></font>
+<font color="#000000">**IQL insert(Object... data)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Вставляет данные в столбцы, указанные методом setInsertRows(). Может вызываться многократно для вставки двух и более строк</font>
+Вставляет данные в столбцы, указанные методом setInsertRows(). Может вызываться многократно для вставки двух и более строк
 
 </td>
 
@@ -393,13 +393,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL setUpdateRows(String... rows)**</font></font>
+<font color="#000000">**IQL setUpdateRows(String... rows)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Устанавливает столбцы для обновления данных.</font> <font face="Calibri, sans-serif">**Имена столбцов указываются с типом данных**</font>
+Устанавливает столбцы для обновления данных. **Имена столбцов указываются с типом данных**
 
 </td>
 
@@ -409,13 +409,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL update(Object... data)**</font></font>
+<font color="#000000">**IQL update(Object... data)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Вставляет данные в столбцы, указанные методом setUpdateRows();</font>
+Вставляет данные в столбцы, указанные методом setUpdateRows();
 
 </td>
 
@@ -425,13 +425,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL setUpsertRows(String... rows)**</font></font>
+<font color="#000000">**IQL setUpsertRows(String... rows)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Устанавливает столбцы для вставки, либо обновления данных.</font> <font face="Calibri, sans-serif">**Имена столбцов указываются с типом данных**</font>
+Устанавливает столбцы для вставки, либо обновления данных. **Имена столбцов указываются с типом данных**
 
 </td>
 
@@ -441,13 +441,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL upsert(Object... data)**</font></font>
+<font color="#000000">**IQL upsert(Object... data)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Вставляет, либо обновляет данные в столбцах, указанных методом setUpsertRows()</font>
+Вставляет, либо обновляет данные в столбцах, указанных методом setUpsertRows()
 
 </td>
 
@@ -457,13 +457,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL delete(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**id)**</font></font>
+<font color="#000000">**IQL delete(****int** **id)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Удаляет запись с указанным id из таблицы</font>
+Удаляет запись с указанным id из таблицы
 
 </td>
 
@@ -473,13 +473,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL delete()**</font></font>
+<font color="#000000">**IQL delete()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Удаляет запись из таблицы</font>
+Удаляет запись из таблицы
 
 </td>
 
@@ -489,13 +489,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL createTable(String tableName, String... rows)**</font></font>
+<font color="#000000">**IQL createTable(String tableName, String... rows)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Создает таблицу</font> <font face="Calibri, sans-serif">**tableName**</font> <font face="Calibri, sans-serif">со столбцами</font> <font face="Calibri, sans-serif">**rows**</font><font face="Calibri, sans-serif">.</font> <font face="Calibri, sans-serif">**Имена столбцов указываются с типом данных**</font>
+Создает таблицу **tableName** со столбцами **rows**. **Имена столбцов указываются с типом данных**
 
 </td>
 
@@ -505,13 +505,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL createTable(String tableName)**</font></font>
+<font color="#000000">**IQL createTable(String tableName)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Создает таблицу</font> <font face="Calibri, sans-serif">**tableName**</font>
+Создает таблицу **tableName**
 
 </td>
 
@@ -521,13 +521,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL addRow(String... rows)**</font></font>
+<font color="#000000">**IQL addRow(String... rows)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Добавляет столбцы в создаваемую таблицу.</font> <font face="Calibri, sans-serif">**Имена столбцов указываются с типом данных**</font>
+Добавляет столбцы в создаваемую таблицу. **Имена столбцов указываются с типом данных**
 
 </td>
 
@@ -537,13 +537,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL addRow(String row)**</font></font>
+<font color="#000000">**IQL addRow(String row)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Добавляет столбец в создаваемую таблицу.</font> <font face="Calibri, sans-serif">**Имя столбца указывается с типом данных**</font>
+Добавляет столбец в создаваемую таблицу. **Имя столбца указывается с типом данных**
 
 </td>
 
@@ -553,13 +553,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL select(String... rows)**</font></font>
+<font color="#000000">**IQL select(String... rows)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Производит выборку всех полей, если параметры не указаны, либо указанных полей из активной таблицы. Вместе с именем таблицы можно указать псевдоним через пробел, иначе псевдоним будет указан в виде</font> <font face="Calibri, sans-serif">**таблица_поле**</font>
+Производит выборку всех полей, если параметры не указаны, либо указанных полей из активной таблицы. Вместе с именем таблицы можно указать псевдоним через пробел, иначе псевдоним будет указан в виде **таблица_поле**
 
 </td>
 
@@ -569,13 +569,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL selectRaw(String select)**</font></font>
+<font color="#000000">**IQL selectRaw(String select)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Произвольный параметр для SELECT, например COUNT(*). Этот метод нельзя использовать вместе с select()</font>
+Произвольный параметр для SELECT, например COUNT(*). Этот метод нельзя использовать вместе с select()
 
 </td>
 
@@ -585,13 +585,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL openBracket()**</font></font>
+<font color="#000000">**IQL openBracket()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Открытие скобки для WHERE</font>
+Открытие скобки для WHERE
 
 </td>
 
@@ -601,13 +601,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL closeBracket()**</font></font>
+<font color="#000000">**IQL closeBracket()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Закрытие скобки для WHERE</font>
+Закрытие скобки для WHERE
 
 </td>
 
@@ -617,19 +617,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL where(String what, String operation, Object value)**</font></font>
+<font color="#000000">**IQL where(String what, String operation, Object value)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Условие для WHERE, где:</font>
+Условие для WHERE, где:
 
-<font face="Calibri, sans-serif">**what**</font> <font face="Calibri, sans-serif">- столбец активной таблицы для которого указывается сравнение.</font> <font face="Calibri, sans-serif">**Имя столбца указывается с типом данных**</font>
+**what** - столбец активной таблицы для которого указывается сравнение. **Имя столбца указывается с типом данных**
 
-<font face="Calibri, sans-serif">**operation**</font> <font face="Calibri, sans-serif">- операция сравнения (константа, либо ее литеральное значение</font>
+**operation** - операция сравнения (константа, либо ее литеральное значение
 
-<font face="Calibri, sans-serif">**value**</font> <font face="Calibri, sans-serif">- значение, с которым сравнивается столблец</font>
+**value** - значение, с которым сравнивается столблец
 
 </td>
 
@@ -639,13 +639,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL where(String what, String operation)**</font></font>
+<font color="#000000">**IQL where(String what, String operation)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Условие для WHERE, не требующее значение (для операций IQL.ISNULL и IQL.ISNTNULL)</font>
+Условие для WHERE, не требующее значение (для операций IQL.ISNULL и IQL.ISNTNULL)
 
 </td>
 
@@ -655,13 +655,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL whereId(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**value)**</font></font>
+<font color="#000000">**IQL whereId(int value)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Условие сравнения id для активной таблицы</font>
+Условие сравнения id для активной таблицы
 
 </td>
 
@@ -671,13 +671,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL or()**</font></font>
+<font color="#000000">**IQL or()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Логическая операция OR, соединяющая условия. После использования сбрасывается в AND</font>
+Логическая операция OR, соединяющая условия. После использования сбрасывается в AND
 
 </td>
 
@@ -687,13 +687,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL and()**</font></font>
+<font color="#000000">**IQL and()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Логическая операция AND, соединяющая условия. Используется по-умолчанию</font>
+Логическая операция AND, соединяющая условия. Используется по-умолчанию
 
 </td>
 
@@ -703,13 +703,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL groupBy(String row,** </font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**tableIndex)**</font></font>
+<font color="#000000">**IQL groupBy(String row, int tableIndex)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Группировка полученных данных по столбцу</font> <font face="Calibri, sans-serif">**row**</font> <font face="Calibri, sans-serif">таблицы под номером</font> <font face="Calibri, sans-serif">**tableIndex**</font>
+Группировка полученных данных по столбцу **row** таблицы под номером **tableIndex**
 
 </td>
 
@@ -719,13 +719,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL groupBy(String row)**</font></font>
+<font color="#000000">**IQL groupBy(String row)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Группировка полученных данных по столбцу</font> <font face="Calibri, sans-serif">**row**</font> <font face="Calibri, sans-serif">активной таблицы</font>
+Группировка полученных данных по столбцу **row** активной таблицы
 
 </td>
 
@@ -735,19 +735,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL orderBy(String row, String type,** </font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**tableIndex)**</font></font>
+<font color="#000000">**IQL orderBy(String row, String type, int tableIndex)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Сортировка, где</font>
+Сортировка, где
 
-<font face="Calibri, sans-serif">**row**</font> <font face="Calibri, sans-serif">- имя столбца, по которому осуществляется сортировка</font>
+**row** - имя столбца, по которому осуществляется сортировка
 
-<font face="Calibri, sans-serif">**type**</font> <font face="Calibri, sans-serif">- направление сортировки (константа, либо ее литеральное значение)</font>
+**type** - направление сортировки (константа, либо ее литеральное значение)
 
-<font face="Calibri, sans-serif">**tableIndex**</font> <font face="Calibri, sans-serif">- номер таблицы</font>
+**tableIndex** - номер таблицы
 
 </td>
 
@@ -757,13 +757,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL orderBy(String row,** </font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**tableIndex)**</font></font>
+<font color="#000000">**IQL orderBy(String row, int tableIndex)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Сортировка по полю</font> <font face="Calibri, sans-serif">**row** </font><font face="Calibri, sans-serif">из таблицы под номером</font> <font face="Calibri, sans-serif">**tableIndex**</font>
+Сортировка по полю **row** из таблицы под номером **tableIndex**
 
 </td>
 
@@ -773,13 +773,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL orderBy(String row, String type)**</font></font>
+<font color="#000000">**IQL orderBy(String row, String type)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Сортировка по полю</font> <font face="Calibri, sans-serif">**row**</font> <font face="Calibri, sans-serif">из активной таблицы в направлении</font> <font face="Calibri, sans-serif">**type**</font>
+Сортировка по полю **row** из активной таблицы в направлении **type**
 
 </td>
 
@@ -789,13 +789,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL limit(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**from,** </font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**to)**</font></font>
+<font color="#000000">**IQL limit(int from, int to)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">LIMIT с</font> <font face="Calibri, sans-serif">**from**</font> <font face="Calibri, sans-serif">по</font> <font face="Calibri, sans-serif">**to**</font>
+LIMIT с **from** по **to**
 
 </td>
 
@@ -805,13 +805,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL limit(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**limit)**</font></font>
+<font color="#000000">**IQL limit(int limit)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">LIMIT с</font> <font face="Calibri, sans-serif">**0**</font> <font face="Calibri, sans-serif">по</font> <font face="Calibri, sans-serif">**limit**</font>
+LIMIT с **0** по **limit**
 
 </td>
 
@@ -821,13 +821,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL join(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**index1, String row1,** </font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**index2, String row2, String side, String type)**</font></font>
+<font color="#000000">**IQL join(int index1, String row1, int index2, String row2, String side, String type)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Объединение таблиц по полю</font> <font face="Calibri, sans-serif">**row1**</font> <font face="Calibri, sans-serif">из таблицы под номером</font> <font face="Calibri, sans-serif">**index1**</font> <font face="Calibri, sans-serif">с полем</font> <font face="Calibri, sans-serif">**row2**</font> <font face="Calibri, sans-serif">из таблицы под номером</font> <font face="Calibri, sans-serif">**index2**</font> <font face="Calibri, sans-serif">с направлением</font> <font face="Calibri, sans-serif">**side**</font> <font face="Calibri, sans-serif">и типом</font> <font face="Calibri, sans-serif">**type**</font><font face="Calibri, sans-serif">, где</font> <font face="Calibri, sans-serif">**side**</font> <font face="Calibri, sans-serif">принимает значение одной из констант</font> <font face="Calibri, sans-serif">**IQL.**</font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**JOIN_LEFT**_</font></font><font face="Calibri, sans-serif">,</font> <font face="Calibri, sans-serif">**IQL.**</font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**JOIN_RIGHT**_</font></font><font face="Calibri, sans-serif">,</font> <font face="Calibri, sans-serif">**IQL**</font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**.JOIN_FULL**_</font></font><font face="Calibri, sans-serif">, а</font> <font face="Calibri, sans-serif">**type**</font> <font face="Calibri, sans-serif">- значения констант</font> <font face="Calibri, sans-serif">**IQL.**</font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**INNER**_</font></font><font face="Calibri, sans-serif">, либо</font> <font face="Calibri, sans-serif">**IQL.**</font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**OUTER**_</font></font>
+Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2** с направлением **side** и типом **type**, где **side** принимает значение одной из констант **IQL.**<font color="#660e7a">_**JOIN_LEFT**_, **IQL.**<font color="#660e7a">_**JOIN_RIGHT**_, **IQL**<font color="#660e7a">_**.JOIN_FULL**_, а **type** - значения констант **IQL.**<font color="#660e7a">_**INNER**_, либо **IQL.**<font color="#660e7a">_**OUTER**_
 
 </td>
 
@@ -837,13 +837,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL join(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**index1, String row1,** </font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**index2, String row2, String typeOrSide)**</font></font>
+<font color="#000000">**IQL join(int index1, String row1, int index2, String row2, String typeOrSide)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Объединение таблиц по полю</font> <font face="Calibri, sans-serif">**row1**</font> <font face="Calibri, sans-serif">из таблицы под номером</font> <font face="Calibri, sans-serif">**index1**</font> <font face="Calibri, sans-serif">с полем</font> <font face="Calibri, sans-serif">**row2**</font> <font face="Calibri, sans-serif">из таблицы под номером</font> <font face="Calibri, sans-serif">**index2**</font><font face="Calibri, sans-serif">, где</font> <font face="Calibri, sans-serif">**typeOrSide**</font> <font face="Calibri, sans-serif">принимает направление, либо тип объединения</font>
+Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2**, где **typeOrSide** принимает направление, либо тип объединения
 
 </td>
 
@@ -853,13 +853,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**IQL join(**</font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**index1, String row1,** </font></font><font color="#000080"><font face="DejaVu Sans Mono, serif">**int** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">**index2, String row2)**</font></font>
+<font color="#000000">**IQL join(int index1, String row1, int index2, String row2)**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Объединение таблиц по полю</font> <font face="Calibri, sans-serif">**row1**</font> <font face="Calibri, sans-serif">из таблицы под номером</font> <font face="Calibri, sans-serif">**index1**</font> <font face="Calibri, sans-serif">с полем</font> <font face="Calibri, sans-serif">**row2**</font> <font face="Calibri, sans-serif">из таблицы под номером</font> <font face="Calibri, sans-serif">**index2**</font>
+Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2**
 
 </td>
 
@@ -869,13 +869,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**PreparedStatement getStatement()**</font></font>
+<font color="#000000">**PreparedStatement getStatement()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Получает объект типа PreparedStatement, содержащий сформированный запрос.</font>
+Получает объект типа PreparedStatement, содержащий сформированный запрос.
 
 </td>
 
@@ -885,13 +885,13 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000"><font face="Calibri, sans-serif">**String getSQL()**</font></font>
+<font color="#000000">**String getSQL()**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Calibri, sans-serif">Получает сформированный запрос в виде текстовой строки. (Экранируется при помощи внутреннего фильтра -</font> <font face="Calibri, sans-serif">**может быть небезопасно**</font><font face="Calibri, sans-serif">, поэтому лучше использовать только для отладки)</font>
+Получает сформированный запрос в виде текстовой строки. (Экранируется при помощи внутреннего фильтра - **может быть небезопасно**, поэтому лучше использовать только для отладки)
 
 </td>
 
@@ -901,258 +901,256 @@
 
 </table>
 
-## <font face="Arial, sans-serif">_**Примеры использования**_</font>
+## <font face="Arial, sans-serif">_**Примеры использования**_
 
-### <font face="Arial, sans-serif">**Простая выборка:**</font>
+### <font face="Arial, sans-serif">**Простая выборка:**
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Connection con = DriverManager.</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">_getConnection_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"url"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"login"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"password"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>
+Connection con = DriverManager._getConnection_(**"url"**,**"login"**,**"password"**);
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"table1"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.select();</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"table1"**);  
+iql.select();  
+PreparedStatement st = iql.getStatement();
 
-<font face="Calibri, sans-serif">Этот же код можно записать следующим образом:</font>
+Этот же код можно записать следующим образом:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con).addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"table1"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).select().getStatement();</font></font>
+PreparedStatement st = **new** IQL(con).addTable(**"table1"**).select().getStatement();
 
-<font face="Calibri, sans-serif">Этот код создаст объекст типа PreparedStatement с SQL кодом:</font>
+Этот код создаст объекст типа PreparedStatement с SQL кодом:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">SELECT * FROM \`table1\`</font></font>
+SELECT * FROM \`table1\`
 
-### <font face="Arial, sans-serif">**Условия:**</font>
+### <font face="Arial, sans-serif">**Условия:**
 
-<font face="Calibri, sans-serif">Простое условие:</font>
+Простое условие:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"table1"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.select();</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.where(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id %i"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">, IQL.</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**EQUAL**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">11</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"table1"**);  
+iql.select();  
+iql.where(**"id %i"**, IQL.<font color="#660e7a">_**EQUAL**_, <font color="#0000ff">11);  
+PreparedStatement st = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Сгенерированный код:</font></font>
+Сгенерированный код:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` =</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">11</font></font>
+SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` = <font color="#0000ff">11
 
-<font face="Calibri, sans-serif">Сложное условие:</font>
+Сложное условие:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"table1"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.select();</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.where(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id %i"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">, IQL.</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**EQUAL**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">11</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.</font></font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"table1"**);  
+iql.select();  
+iql.where(**"id %i"**, IQL.<font color="#660e7a">_**EQUAL**_, <font color="#0000ff">11);  
+iql.openBracket().  
+where(**"name %s"**, IQL.<font color="#660e7a">_**LIKE**_, **"John%"**).or().where(**"name %s"**, IQL.<font color="#660e7a">_**LIKE**_, **"Michael%"**).  
+closeBracket();  
+PreparedStatement st = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">openBracket().</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">where(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">, IQL.</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LIKE**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"John%"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).or().where(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">, IQL.</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LIKE**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"Michael%"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">closeBracket();</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>
+SQL:
 
-<font face="Calibri, sans-serif">SQL:</font>
+SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` = <font color="#0000ff">11 AND (\`table1\`.\`name\` LIKE **'John%'** OR \`table1\`.\`name\` LIKE **'Michael%'**)
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` =</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">11</font> </font><font color="#000000"><font face="DejaVu Sans Mono, serif">AND (\`table1\`.\`name\` LIKE</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**'John%'** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">OR \`table1\`.\`name\` LIKE</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**'Michael%'**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">)</font></font>
+### <font face="Arial, sans-serif">**Выборка определенных полей:**
 
-### <font face="Arial, sans-serif">**Выборка определенных полей:**</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"table1"**);  
+iql.select(**"id"**, **"name"**);  
+PreparedStatement st = iql.getStatement();  
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"table1"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.select(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>  
+Сгенерирует следующий SQL-код:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Сгенерирует следующий SQL-код:</font></font>
+SELECT \`table1\`.\`id\` AS \`table1_id\`, \`table1\`.\`name\` AS \`table1_name\` FROM \`table1\`
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">SELECT \`table1\`.\`id\` AS \`table1_id\`, \`table1\`.\`name\` AS \`table1_name\` FROM \`table1\`</font></font>
+Как видно из примера - указание полей для метода select() приводит к указанию в запросе псевдонимов полей при помощи AS в виде _**имятаблицы_имяполя**_. Это сделано для того, чтобы имена столбцов не накладывались друг на друга при объединении таблиц. Для указания собственного псевдонима для поля его нужно ввести через пробел после самого имени поля:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Как видно из примера - указание полей для метода select() приводит к указанию в запросе псевдонимов полей при помощи AS в виде</font> </font><font color="#000000"><font face="DejaVu Sans Mono, serif">_**имятаблицы_имяполя**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">. Это сделано для того, чтобы имена столбцов не накладывались друг на друга при объединении таблиц. Для указания собственного псевдонима для поля его нужно ввести через пробел после самого имени поля:</font></font>
+iql.select(**"id id"**, **"name name"**);
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.select(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name name"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>
+Например:
 
-<font face="Calibri, sans-serif">Например:</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"table1"**);  
+iql.select(**"id id"**, **"name username"**);  
+PreparedStatement st = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"table1"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.select(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name username"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>
+Приведет к созданию следующего кода:
 
-<font face="Calibri, sans-serif">Приведет к созданию следующего кода:</font>
+SELECT \`table1\`.\`id\` AS \`id\`, \`table1\`.\`name\` AS \`username\` FROM \`table1\`
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">SELECT \`table1\`.\`id\` AS \`id\`, \`table1\`.\`name\` AS \`username\` FROM \`table1\`</font></font>
+### <font face="Arial, sans-serif">**Объединение таблиц:**
 
-### <font face="Arial, sans-serif">**Объединение таблиц:**</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"users"**, **"messages"**);  
+iql.join(<font color="#0000ff">1, **"id"**, <font color="#0000ff">2, **"user_id"**);  
+iql.setTable(<font color="#0000ff">1).select(**"id user_id"**, **"login login"**);  
+iql.setTable(<font color="#0000ff">2).select(**"id message_id"**, **"date"**, **"text text"**);  
+PreparedStatement st = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"users"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"messages"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.join(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">1</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">2</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"user_id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setTable(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">1</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).select(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id user_id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"login login"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setTable(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">2</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).select(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id message_id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"date"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"text text"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>
+Сгенерирует следующий код:
 
-<font face="Calibri, sans-serif">Сгенерирует следующий код:</font>
+SELECT
 
-<font face="Calibri, sans-serif">SELECT</font>
+\`users\`.\`id\` AS \`user_id\`,
 
-<font face="Calibri, sans-serif">\`users\`.\`id\` AS \`user_id\`,</font>
+\`users\`.\`login\` AS \`login\`,
 
-<font face="Calibri, sans-serif">\`users\`.\`login\` AS \`login\`,</font>
+\`messages\`.\`id\` AS \`message_id\`,
 
-<font face="Calibri, sans-serif">\`messages\`.\`id\` AS \`message_id\`,</font>
+\`messages\`.\`date\` AS \`messages_date\`,
 
-<font face="Calibri, sans-serif">\`messages\`.\`date\` AS \`messages_date\`,</font>
+\`messages\`.\`text\` AS \`text\`
 
-<font face="Calibri, sans-serif">\`messages\`.\`text\` AS \`text\`</font>
+FROM \`users\`
 
-<font face="Calibri, sans-serif">FROM \`users\`</font>
+JOIN \`messages\` ON \`users\`.\`id\` = \`messages\`.\`user_id\`
 
-<font face="Calibri, sans-serif">JOIN \`messages\` ON \`users\`.\`id\` = \`messages\`.\`user_id\`</font>
+### <font face="Arial, sans-serif">**Выборка из нескольких таблиц с LIMIT, GROUP BY и ORDER BY**
 
-### <font face="Arial, sans-serif">**Выборка из нескольких таблиц с LIMIT, GROUP BY и ORDER BY**</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"users"**,**"organisation_user"**,**"organisations"**);  
+//Номера таблиц 1 2 3  
+iql.join(<font color="#0000ff">1, **"id"**, <font color="#0000ff">2, **"user_id"**);  
+iql.join(<font color="#0000ff">2, **"organisation_id"**, <font color="#0000ff">3, **"id"**);  
+iql.setTable(<font color="#0000ff">1).select(**"login login"**).where(**"login %s"**, IQL.<font color="#660e7a">_**LIKE**_, **"d0%"**);  
+iql.setTable(<font color="#0000ff">3).select(**"organisation_name orgname"**).where(**"type %i"**, **"="**, <font color="#0000ff">1);  
+iql.groupBy(**"organisation_name"**, <font color="#0000ff">3);  
+iql.orderBy(**"organisation_name"**, IQL.<font color="#660e7a">_**DESC**_, <font color="#0000ff">3);  
+iql.limit(<font color="#0000ff">10);  
+PreparedStatement ps = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"users"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisation_user"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisations"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">//Номера таблиц 1 2 3</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.join(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">1</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">2</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"user_id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.join(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">2</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisation_id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">3</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"id"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setTable(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">1</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).select(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"login login"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).where(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"login %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">, IQL.</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LIKE**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"d0%"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setTable(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">3</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).select(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisation_name orgname"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).where(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"type %i"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"="**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">1</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.groupBy(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisation_name"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">3</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.orderBy(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisation_name"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">, IQL.</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**DESC**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">3</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.limit(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">10</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement ps = iql.getStatement();</font></font>
+Сгенерирует следующий код:
 
-<font face="Calibri, sans-serif">Сгенерирует следующий код:</font>
+SELECT
 
-<font face="Calibri, sans-serif">SELECT</font>
+\`users\`.\`login\` AS \`login\`,
 
-<font face="Calibri, sans-serif">\`users\`.\`login\` AS \`login\`,</font>
+\`organisations\`.\`organisation_name\` AS \`orgname\`
 
-<font face="Calibri, sans-serif">\`organisations\`.\`organisation_name\` AS \`orgname\`</font>
+FROM \`users\`
 
-<font face="Calibri, sans-serif">FROM \`users\`</font>
+JOIN \`organisation_user\` ON \`users\`.\`id\` = \`organisation_user\`.\`user_id\`
 
-<font face="Calibri, sans-serif">JOIN \`organisation_user\` ON \`users\`.\`id\` = \`organisation_user\`.\`user_id\`</font>
+JOIN \`organisations\` ON \`organisation_user\`.\`organisation_id\` = \`organisations\`.\`id\`
 
-<font face="Calibri, sans-serif">JOIN \`organisations\` ON \`organisation_user\`.\`organisation_id\` = \`organisations\`.\`id\`</font>
+WHERE
 
-<font face="Calibri, sans-serif">WHERE</font>
+\`users\`.\`login\` LIKE 'd0%' AND
 
-<font face="Calibri, sans-serif">\`users\`.\`login\` LIKE 'd0%' AND</font>
+\`organisations\`.\`type\` = 1
 
-<font face="Calibri, sans-serif">\`organisations\`.\`type\` = 1</font>
+GROUP BY \`organisations\`.\`organisation_name\`
 
-<font face="Calibri, sans-serif">GROUP BY \`organisations\`.\`organisation_name\`</font>
+ORDER BY \`organisations\`.\`organisation_name\` DESC
 
-<font face="Calibri, sans-serif">ORDER BY \`organisations\`.\`organisation_name\` DESC</font>
+LIMIT 0, 10
 
-<font face="Calibri, sans-serif">LIMIT 0, 10</font>
+### <font face="Arial, sans-serif">**Создание таблиц:**
 
-### <font face="Arial, sans-serif">**Создание таблиц:**</font>
+Способ №1:
 
-<font face="Calibri, sans-serif">Способ №1:</font>
+PreparedStatement st = **new** IQL(con).createTable(**"mytable"**, **"name %s"**, **"date %d"**, **"desc %t"**, **"price %i"**).getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con).createTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"mytable"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"date %d"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"desc %t"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"price %i"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">).getStatement();</font></font>
+Способ №2:
 
-<font face="Calibri, sans-serif">Способ №2:</font>
+IQL iql = **new** IQL(con);  
+iql.createTable(**"mytable"**);  
+iql.addRow(**"name %s"**, **"date %d"**, **"desc %t"**, **"price %i"**);  
+PreparedStatement st = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.createTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"mytable"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addRow(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"date %d"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"desc %t"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"price %i"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>
+Способ №3:
 
-<font face="Calibri, sans-serif">Способ №3:</font>
+IQL iql = **new** IQL(con);  
+iql.createTable(**"mytable"**);  
+iql.addRow(**"name %s"**);  
+iql.addRow(**"date %d"**);  
+iql.addRow(**"desc %t"**);  
+iql.addRow(**"price %i"**);  
+PreparedStatement st = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.createTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"mytable"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addRow(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addRow(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"date %d"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addRow(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"desc %t"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addRow(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"price %i"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement st = iql.getStatement();</font></font>
+Приведет к генерации следующего SQL-кода:
 
-<font face="Calibri, sans-serif">Приведет к генерации следующего SQL-кода:</font>
+CREATE TABLE \`mytable\`(\`id\` INTEGER PRIMARY KEY AUTO_INCREMENT, \`name\` VARCHAR(<font color="#0000ff">255), \`date\` INTEGER, \`desc\` TEXT, \`price\` INTEGER)
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">CREATE TABLE \`mytable\`(\`id\` INTEGER PRIMARY KEY AUTO_INCREMENT, \`name\` VARCHAR(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">255</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">), \`date\` INTEGER, \`desc\` TEXT, \`price\` INTEGER)</font></font>
+### <font face="Arial, sans-serif">**Вставка данных:**
 
-### <font face="Arial, sans-serif">**Вставка данных:**</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"mytable"**);  
+iql.setInsertRows(**"name %s"**, **"register_date %d"**, **"level %i"**);  
+iql.insert(**"User1"**, **"17.05.2017"**, <font color="#0000ff">4);  
+iql.insert(**"User2"**, **"12.03.2016"**, <font color="#0000ff">5);  
+Statement st = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"mytable"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setInsertRows(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"register_date %d"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"level %i"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.insert(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"User1"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"17.05.2017"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">4</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.insert(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"User2"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"12.03.2016"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">5</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Statement st = iql.getStatement();</font></font>
+Сгенерирует следующий код:
 
-<font face="Calibri, sans-serif">Сгенерирует следующий код:</font>
+INSERT INTO \`mytable\`(\`name\`, \`register_date\`, \`level\`) VALUES ('User1', 1494968400, 4), ('User2', 1457730000, 5)
 
-<font face="Calibri, sans-serif">INSERT INTO \`mytable\`(\`name\`, \`register_date\`, \`level\`) VALUES ('User1', 1494968400, 4), ('User2', 1457730000, 5)</font>
+Следует отметить, что формат даты для %d, в случае получения объекта String для такого поля, по умолчанию установлен в dd.MM.yyyy
 
-<font face="Calibri, sans-serif">Следует отметить, что формат даты для %d, в случае получения объекта String для такого поля, по умолчанию установлен в dd.MM.yyyy</font>
+### <font face="Arial, sans-serif">**Обновление данных:**
 
-### <font face="Arial, sans-serif">**Обновление данных:**</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"organisations"**);  
+iql.setUpdateRows(**"name %s"**, **"address %s"**);  
+iql.update(**"New orgname"**, **"New address"**);  
+iql.whereId(<font color="#0000ff">112);  
+PreparedStatement ps = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisations"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setUpdateRows(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"address %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.update(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"New orgname"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"New address"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.whereId(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">112</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement ps = iql.getStatement();</font></font>
+Сгенерирует следующий код:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Сгенерирует следующий код:</font></font>
+UPDATE \`organisations\` SET \`name\` = 'New orgname', \`address\` = 'New address' WHERE \`organisations\`.\`id\` = 112
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">UPDATE \`organisations\` SET \`name\` = 'New orgname', \`address\` = 'New address' WHERE \`organisations\`.\`id\` = 112</font></font>
+Стоит отметить, что методы getStatement() и getSQL() для этого запроса могут выбросить исключение InsecureOperationException (RuntimeException), если не вызван ни один из методов where() или whereId()
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Стоит отметить, что методы getStatement() и getSQL() для этого запроса могут выбросить исключение InsecureOperationException (RuntimeException), если не вызван ни один из методов where() или whereId()</font></font>
+### <font face="Arial, sans-serif">**Операция UPSERT**
 
-### <font face="Arial, sans-serif">**Операция UPSERT**</font>
+Эта операция не является прямой SQL-операцией, а является всего лишь оберткой над UPDATE и INSERT
 
-<font face="Calibri, sans-serif">Эта операция не является прямой SQL-операцией, а является всего лишь оберткой над UPDATE и INSERT</font>
+Например, переделанный вариант предыдущего примера:
 
-<font face="Calibri, sans-serif">Например, переделанный вариант предыдущего примера:</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"organisations"**);  
+iql.setUpsertRows(**"name %s"**, **"address %s"**);  
+iql.upsert(**"New orgname"**, **"New address"**);  
+iql.whereId(<font color="#0000ff">112);  
+PreparedStatement ps = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisations"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setUpsertRows(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"address %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.upsert(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"New orgname"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"New address"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.whereId(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">112</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement ps = iql.getStatement();</font></font>
+сгенерирует тот же код:
 
-<font face="Calibri, sans-serif">сгенерирует тот же код:</font>
+UPDATE \`organisations\` SET \`name\` = 'New orgname', \`address\` = 'New address' WHERE \`organisations\`.\`id\` = 112
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">UPDATE \`organisations\` SET \`name\` = 'New orgname', \`address\` = 'New address' WHERE \`organisations\`.\`id\` = 112</font></font>
+Однако, если не произведено вызова метода where(), либо whereId(), например:
 
-<font face="Calibri, sans-serif">Однако, если не произведено вызова метода where(), либо whereId(), например:</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"organisations"**);  
+iql.setUpsertRows(**"name %s"**, **"address %s"**);  
+iql.upsert(**"New orgname"**, **"New address"**);  
+PreparedStatement ps = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"organisations"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.setUpsertRows(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"name %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"address %s"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.upsert(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"New orgname"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"New address"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement ps = iql.getStatement();</font></font>
+То будет сгенерирован SQL код для вставки данных:
 
-<font face="Calibri, sans-serif">То будет сгенерирован SQL код для вставки данных:</font>
+INSERT INTO \`organisations\`(\`name\`, \`address\`) VALUES ('New orgname', 'New address')
 
-<font face="Calibri, sans-serif">INSERT INTO \`organisations\`(\`name\`, \`address\`) VALUES ('New orgname', 'New address')</font>
+### <font face="Arial, sans-serif">**Удаление данных**
 
-### <font face="Arial, sans-serif">**Удаление данных**</font>
+Удаление по id:
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Удаление по id:</font></font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"users"**);  
+iql.delete(<font color="#0000ff">12);  
+PreparedStatement ps = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"users"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.delete(</font></font><font color="#0000ff"><font face="DejaVu Sans Mono, serif">12</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement ps = iql.getStatement();</font></font>
+Сгенерирует следующий код:
 
-<font face="Calibri, sans-serif">Сгенерирует следующий код:</font>
+DELETE FROM \`users\` WHERE \`users\`.\`id\` = 12
 
-<font face="Calibri, sans-serif">DELETE FROM \`users\` WHERE \`users\`.\`id\` = 12</font>
+Удаление по произвольному полю:
 
-<font face="Calibri, sans-serif">Удаление по произвольному полю:</font>
+IQL iql = **new** IQL(con);  
+iql.addTable(**"users"**);  
+iql.delete();  
+iql.where(**"login_date %d"**, IQL.<font color="#660e7a">_**LESS**_, **"18.05.2015"**);  
+PreparedStatement ps = iql.getStatement();
 
-<font color="#000000"><font face="DejaVu Sans Mono, serif">IQL iql =</font> </font><font color="#000080"><font face="DejaVu Sans Mono, serif">**new** </font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">IQL(con);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.addTable(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"users"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.delete();</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">iql.where(</font></font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"login_date %d"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">, IQL.</font></font><font color="#660e7a"><font face="DejaVu Sans Mono, serif">_**LESS**_</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">,</font> </font><font color="#008000"><font face="DejaVu Sans Mono, serif">**"18.05.2015"**</font></font><font color="#000000"><font face="DejaVu Sans Mono, serif">);</font></font>  
-<font color="#000000"><font face="DejaVu Sans Mono, serif">PreparedStatement ps = iql.getStatement();</font></font>
+Сгенерирует следующий код:
 
-<font face="Calibri, sans-serif">Сгенерирует следующий код:</font>
+DELETE FROM \`users\` WHERE \`users\`.\`login_date\` < 1431896400
 
-<font face="Calibri, sans-serif">DELETE FROM \`users\` WHERE \`users\`.\`login_date\` < 1431896400</font>
-
-<font color="#000000"><font face="DejaVu Sans Mono, serif">Стоит отметить, что методы getStatement() и getSQL() для этого запроса могут выбросить исключение InsecureOperationException (RuntimeException), если не вызван ни один из методов where() или whereId()</font></font>
+Стоит отметить, что методы getStatement() и getSQL() для этого запроса могут выбросить исключение InsecureOperationException (RuntimeException), если не вызван ни один из методов where() или whereId()
