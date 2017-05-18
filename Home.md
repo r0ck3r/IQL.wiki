@@ -1,8 +1,14 @@
-## <font face="Arial, sans-serif">_**Преимущества**_
+## _**Цель создания**_
+Класс IQL был разработан для сокращения времени составления простых SQL запросов и минимизации риска ошибок синтаксиса
+
+## _**Недостатки**_
+1. Подходит преимущественно для CRUD без сложной логики
+
+## _**Преимущества**_
 
 1.  Исключение синтаксических ошибок при составлении запроса
 
-2.  Запросы INSERT и UPDATE в SQL, несмотря на схожесть операций, имеют абсолютно разный вид
+2.  Запросы вставки и обновления данных имеют схожую структуру, в отличие от SQL, где работа с операторами INSERT и UPDATE полностью отличается
 
 3.  Упрощение работы с входными данными - не нужно использовать методы setString(), setInt() и другие методы ввода данных из PreparedStatment, достаточно просто ввести соотвествующие переменные
 
@@ -24,34 +30,34 @@
 
 12.  Упрощение многострочной вставки данных - не нужно конкатенировать запросы - достаточно просто вызывать метод insert() для каждой новой строки
 
-## <font face="Arial, sans-serif">_**Встроенные константы**_
+## _**Встроенные константы**_
 
-### <font face="Arial, sans-serif">**Операции сравнения WHERE:**
+### **Операции сравнения WHERE:**
 
-<font color="#660e7a">_**EQUAL** _= **"="**;  
-<font color="#660e7a">_**NOT**__<font color="#660e7a">_**EQUAL**_<font color="#000000"> = **"!="**;  
-<font color="#660e7a">_**MORE**_<font color="#000000"> = **">"**;  
-<font color="#660e7a">_**MORENEQUAL**_<font color="#000000"> = **">="**;  
-<font color="#660e7a">_**LESSNEQUAL**_<font color="#000000"> = **"<="**;  
-<font color="#660e7a">_**LESS**_<font color="#000000"> = **"<"**;  
-<font color="#660e7a">_**ISNULL**_<font color="#000000"> = **"isnull"**;  
-<font color="#660e7a">_**ISNTNULL**_<font color="#000000"> = **"isntnull"**;  
-<font color="#660e7a">_**LIKE**_<font color="#000000"> = **"like"**;  
+_**EQUAL** _= **"="**;  
+_**NOT**___**EQUAL**_<font color="#000000"> = **"!="**;  
+_**MORE**_<font color="#000000"> = **">"**;  
+_**MORENEQUAL**_<font color="#000000"> = **">="**;  
+_**LESSNEQUAL**_<font color="#000000"> = **"<="**;  
+_**LESS**_<font color="#000000"> = **"<"**;  
+_**ISNULL**_<font color="#000000"> = **"isnull"**;  
+_**ISNTNULL**_<font color="#000000"> = **"isntnull"**;  
+_**LIKE**_<font color="#000000"> = **"like"**;  
 
-<font face="Arial, sans-serif">**Направления для JOIN:**  
-<font color="#660e7a">_**JOIN**_<font face="Arial, sans-serif">**_**<font color="#660e7a">_**FULL**_= **"full"**;  
-<font color="#660e7a">_**JOIN**__<font color="#660e7a">_**LEFT**_<font color="#000000"> = **"left"**;  
-<font color="#660e7a">_**JOIN**__<font color="#660e7a">_**RIGHT**_<font color="#000000"> = **"right"**;  
+**Направления для JOIN:**  
+_**JOIN**_**_**_**FULL**_= **"full"**;  
+_**JOIN**___**LEFT**_<font color="#000000"> = **"left"**;  
+_**JOIN**___**RIGHT**_<font color="#000000"> = **"right"**;  
 
-<font face="Arial, sans-serif">**Типы JOIN:**  
-<font color="#660e7a">_**JOIN**_<font face="Arial, sans-serif">**_**<font color="#660e7a">_**OUTER**_= **"outer"**;  
-<font color="#660e7a">_**JOIN**__<font color="#660e7a">_**INNER**_<font color="#000000"> = **"inner"**;  
+**Типы JOIN:**  
+_**JOIN**_**_**_**OUTER**_= **"outer"**;  
+_**JOIN**___**INNER**_<font color="#000000"> = **"inner"**;  
 
-<font face="Arial, sans-serif">**Направления сортировки:**  
-<font color="#660e7a">_**ASC**_= **"asc"**;  
-<font color="#660e7a">_**DESC**_<font color="#000000"> = **"desc"**;
+**Направления сортировки:**  
+_**ASC**_= **"asc"**;  
+_**DESC**_<font color="#000000"> = **"desc"**;
 
-## <font face="Arial, sans-serif">_**Типы данных в запросах**_
+## _**Типы данных в запросах**_
 
 <table width="1375" cellspacing="0" cellpadding="7"><colgroup><col width="69"> <col width="215"> <col width="1047"></colgroup>
 
@@ -61,19 +67,19 @@
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-<font face="Arial, sans-serif">**Тип IQL**
+**Тип IQL**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
 
-<font face="Arial, sans-serif">**Тип при создании таблицы**
+**Тип при создании таблицы**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
 
-<font face="Arial, sans-serif">**Тип при вставке в запрос**
+**Тип при вставке в запрос**
 
 </td>
 
@@ -215,15 +221,15 @@ boolean, либо String
 
 </table>
 
-## <font face="Arial, sans-serif">_**Методы и интерфейсы**_
+## _**Методы и интерфейсы**_
 
-### <font face="Arial, sans-serif">**Интерфейс StringFilter**
+### **Интерфейс StringFilter**
 
 Это функциональный интерфейс, который служит для обработки строк. Его метод:
 
 String filter(String in);
 
-### <font face="Arial, sans-serif">**Методы:**
+### **Методы:**
 
 <table width="1414" cellspacing="0" cellpadding="7"><colgroup><col width="745"> <col width="639"></colgroup>
 
@@ -233,13 +239,13 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font face="Arial, sans-serif">**Метод**
+**Метод**
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-<font face="Arial, sans-serif">**Описание**
+**Описание**
 
 </td>
 
@@ -827,7 +833,7 @@ LIMIT с **0** по **limit**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2** с направлением **side** и типом **type**, где **side** принимает значение одной из констант **IQL.**<font color="#660e7a">_**JOIN_LEFT**_, **IQL.**<font color="#660e7a">_**JOIN_RIGHT**_, **IQL**<font color="#660e7a">_**.JOIN_FULL**_, а **type** - значения констант **IQL.**<font color="#660e7a">_**INNER**_, либо **IQL.**<font color="#660e7a">_**OUTER**_
+Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2** с направлением **side** и типом **type**, где **side** принимает значение одной из констант **IQL.**_**JOIN_LEFT**_, **IQL.**_**JOIN_RIGHT**_, **IQL**_**.JOIN_FULL**_, а **type** - значения констант **IQL.**_**INNER**_, либо **IQL.**_**OUTER**_
 
 </td>
 
@@ -901,9 +907,9 @@ LIMIT с **0** по **limit**
 
 </table>
 
-## <font face="Arial, sans-serif">_**Примеры использования**_
+## _**Примеры использования**_
 
-### <font face="Arial, sans-serif">**Простая выборка:**
+### **Простая выборка:**
 
 Connection con = DriverManager._getConnection_(**"url"**,**"login"**,**"password"**);
 
@@ -920,14 +926,14 @@ PreparedStatement st = **new** IQL(con).addTable(**"table1"**).select().getState
 
 SELECT * FROM \`table1\`
 
-### <font face="Arial, sans-serif">**Условия:**
+### **Условия:**
 
 Простое условие:
 
 IQL iql = **new** IQL(con);  
 iql.addTable(**"table1"**);  
 iql.select();  
-iql.where(**"id %i"**, IQL.<font color="#660e7a">_**EQUAL**_, <font color="#0000ff">11);  
+iql.where(**"id %i"**, IQL._**EQUAL**_, <font color="#0000ff">11);  
 PreparedStatement st = iql.getStatement();
 
 Сгенерированный код:
@@ -939,9 +945,9 @@ SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` = <font color="#0000ff">11
 IQL iql = **new** IQL(con);  
 iql.addTable(**"table1"**);  
 iql.select();  
-iql.where(**"id %i"**, IQL.<font color="#660e7a">_**EQUAL**_, <font color="#0000ff">11);  
+iql.where(**"id %i"**, IQL._**EQUAL**_, <font color="#0000ff">11);  
 iql.openBracket().  
-where(**"name %s"**, IQL.<font color="#660e7a">_**LIKE**_, **"John%"**).or().where(**"name %s"**, IQL.<font color="#660e7a">_**LIKE**_, **"Michael%"**).  
+where(**"name %s"**, IQL._**LIKE**_, **"John%"**).or().where(**"name %s"**, IQL._**LIKE**_, **"Michael%"**).  
 closeBracket();  
 PreparedStatement st = iql.getStatement();
 
@@ -949,7 +955,7 @@ SQL:
 
 SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` = <font color="#0000ff">11 AND (\`table1\`.\`name\` LIKE **'John%'** OR \`table1\`.\`name\` LIKE **'Michael%'**)
 
-### <font face="Arial, sans-serif">**Выборка определенных полей:**
+### **Выборка определенных полей:**
 
 IQL iql = **new** IQL(con);  
 iql.addTable(**"table1"**);  
@@ -975,7 +981,7 @@ PreparedStatement st = iql.getStatement();
 
 SELECT \`table1\`.\`id\` AS \`id\`, \`table1\`.\`name\` AS \`username\` FROM \`table1\`
 
-### <font face="Arial, sans-serif">**Объединение таблиц:**
+### **Объединение таблиц:**
 
 IQL iql = **new** IQL(con);  
 iql.addTable(**"users"**, **"messages"**);  
@@ -1002,17 +1008,17 @@ FROM \`users\`
 
 JOIN \`messages\` ON \`users\`.\`id\` = \`messages\`.\`user_id\`
 
-### <font face="Arial, sans-serif">**Выборка из нескольких таблиц с LIMIT, GROUP BY и ORDER BY**
+### **Выборка из нескольких таблиц с LIMIT, GROUP BY и ORDER BY**
 
 IQL iql = **new** IQL(con);  
 iql.addTable(**"users"**,**"organisation_user"**,**"organisations"**);  
 //Номера таблиц 1 2 3  
 iql.join(<font color="#0000ff">1, **"id"**, <font color="#0000ff">2, **"user_id"**);  
 iql.join(<font color="#0000ff">2, **"organisation_id"**, <font color="#0000ff">3, **"id"**);  
-iql.setTable(<font color="#0000ff">1).select(**"login login"**).where(**"login %s"**, IQL.<font color="#660e7a">_**LIKE**_, **"d0%"**);  
+iql.setTable(<font color="#0000ff">1).select(**"login login"**).where(**"login %s"**, IQL._**LIKE**_, **"d0%"**);  
 iql.setTable(<font color="#0000ff">3).select(**"organisation_name orgname"**).where(**"type %i"**, **"="**, <font color="#0000ff">1);  
 iql.groupBy(**"organisation_name"**, <font color="#0000ff">3);  
-iql.orderBy(**"organisation_name"**, IQL.<font color="#660e7a">_**DESC**_, <font color="#0000ff">3);  
+iql.orderBy(**"organisation_name"**, IQL._**DESC**_, <font color="#0000ff">3);  
 iql.limit(<font color="#0000ff">10);  
 PreparedStatement ps = iql.getStatement();
 
@@ -1042,7 +1048,7 @@ ORDER BY \`organisations\`.\`organisation_name\` DESC
 
 LIMIT 0, 10
 
-### <font face="Arial, sans-serif">**Создание таблиц:**
+### **Создание таблиц:**
 
 Способ №1:
 
@@ -1069,7 +1075,7 @@ PreparedStatement st = iql.getStatement();
 
 CREATE TABLE \`mytable\`(\`id\` INTEGER PRIMARY KEY AUTO_INCREMENT, \`name\` VARCHAR(<font color="#0000ff">255), \`date\` INTEGER, \`desc\` TEXT, \`price\` INTEGER)
 
-### <font face="Arial, sans-serif">**Вставка данных:**
+### **Вставка данных:**
 
 IQL iql = **new** IQL(con);  
 iql.addTable(**"mytable"**);  
@@ -1084,7 +1090,7 @@ INSERT INTO \`mytable\`(\`name\`, \`register_date\`, \`level\`) VALUES ('User1',
 
 Следует отметить, что формат даты для %d, в случае получения объекта String для такого поля, по умолчанию установлен в dd.MM.yyyy
 
-### <font face="Arial, sans-serif">**Обновление данных:**
+### **Обновление данных:**
 
 IQL iql = **new** IQL(con);  
 iql.addTable(**"organisations"**);  
@@ -1099,7 +1105,7 @@ UPDATE \`organisations\` SET \`name\` = 'New orgname', \`address\` = 'New addres
 
 Стоит отметить, что методы getStatement() и getSQL() для этого запроса могут выбросить исключение InsecureOperationException (RuntimeException), если не вызван ни один из методов where() или whereId()
 
-### <font face="Arial, sans-serif">**Операция UPSERT**
+### **Операция UPSERT**
 
 Эта операция не является прямой SQL-операцией, а является всего лишь оберткой над UPDATE и INSERT
 
@@ -1128,7 +1134,7 @@ PreparedStatement ps = iql.getStatement();
 
 INSERT INTO \`organisations\`(\`name\`, \`address\`) VALUES ('New orgname', 'New address')
 
-### <font face="Arial, sans-serif">**Удаление данных**
+### **Удаление данных**
 
 Удаление по id:
 
@@ -1146,7 +1152,7 @@ DELETE FROM \`users\` WHERE \`users\`.\`id\` = 12
 IQL iql = **new** IQL(con);  
 iql.addTable(**"users"**);  
 iql.delete();  
-iql.where(**"login_date %d"**, IQL.<font color="#660e7a">_**LESS**_, **"18.05.2015"**);  
+iql.where(**"login_date %d"**, IQL._**LESS**_, **"18.05.2015"**);  
 PreparedStatement ps = iql.getStatement();
 
 Сгенерирует следующий код:
