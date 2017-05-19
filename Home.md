@@ -54,7 +54,7 @@
 ### **Операции сравнения WHERE:**
 <table>
 <tr><td>EQUAL</td><td>"="</td></tr>
-<tr><td>NOT_EQUAL</td><td>"&lt;&gt;"</td></tr>
+<tr><td>NOT_EQUAL</td><td>"!="</td></tr>
 <tr><td>MORE</td><td>">"</td></tr>
 <tr><td>MORENEQUAL</td><td>">="</td></tr>
 <tr><td>LESSNEQUAL</td><td>"<="</td></tr>
