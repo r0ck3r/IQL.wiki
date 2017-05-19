@@ -1,9 +1,6 @@
 ## _**Цель создания**_
 Класс IQL был разработан для сокращения времени составления простых SQL запросов и минимизации риска ошибок синтаксиса
 
-## _**Недостатки**_
-1. Подходит преимущественно для CRUD без сложной логики
-
 ## _**Преимущества**_
 
 1.  Исключение синтаксических ошибок при составлении запроса
@@ -24,11 +21,16 @@
 
 9.  Порядок команд не имеет значения, например GROUP BY можно указать после LIMIT, WHERE после ORDER BY, а JOIN перед SELECT
 
-10.  Каждый запрос начинается с ввода таблиц, например для запроса SELECT сначала добавляются необходимые таблицы методом addTable(), тоже самое нужно сделать и для запросов UPDATE, INSERT, DELETE
+10.  Каждый запрос имеет похожую структуру и начинается с ввода таблиц, например для запроса SELECT сначала добавляются необходимые таблицы методом addTable(), тоже самое нужно сделать и для запросов UPDATE, INSERT, DELETE
 
 11.  Может вернуть сгенерированный SQL-код, в отличие от PreparedStatement
 
 12.  Упрощение многострочной вставки данных - не нужно конкатенировать запросы - достаточно просто вызывать метод insert() для каждой новой строки
+
+## _**Недостатки**_
+1. Подходит преимущественно для CRUD без сложной логики
+2. Поддерживает не все типы данных
+3. Нельзя в одном запросе использовать функции и обычный выбор полей
 
 ## _**Встроенные константы**_
 
@@ -89,7 +91,7 @@ _**DESC**_<font color="#000000"> = **"desc"**;
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-**%s**
+%s
 
 </td>
 
@@ -111,7 +113,7 @@ String, дополнительно обрабатываемый перед вс�
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-**%v**
+%v
 
 </td>
 
@@ -133,7 +135,7 @@ String без дополнительной обработки (Только эк
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-**%t**
+%t
 
 </td>
 
@@ -155,7 +157,7 @@ String, с дополнительной обработкой перед вста
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-**%i**
+%i
 
 </td>
 
@@ -177,7 +179,7 @@ int, без дополнительных обработок
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-**%d**
+%d
 
 </td>
 
@@ -199,7 +201,7 @@ int, Date, либо String. В последнем случае String будет
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
-**%b**
+%b
 
 </td>
 
@@ -229,7 +231,7 @@ boolean, либо String
 
 String filter(String in);
 
-### **Методы:**
+### **Методы класса IQL:**
 
 <table width="1414" cellspacing="0" cellpadding="7"><colgroup><col width="745"> <col width="639"></colgroup>
 
@@ -255,7 +257,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-**static void** **setStringFilter(StringFilter sf)**
+static void setStringFilter(StringFilter sf)
 
 </td>
 
@@ -271,7 +273,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-**static void** **setTextFilter(StringFilter sf)**
+static void setTextFilter(StringFilter sf)
 
 </td>
 
@@ -287,7 +289,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-**static void** **setDateFormat(String format)**
+static voi setDateFormat(String format)
 
 </td>
 
@@ -303,7 +305,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-**void** **reset()**
+void reset()
 
 </td>
 
@@ -319,7 +321,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL setConnection(Connection con)**
+IQL setConnection(Connection con)
 
 </td>
 
@@ -335,7 +337,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL addTable(String... tables)**
+IQL addTable(String... tables)
 
 </td>
 
@@ -351,7 +353,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL setTable(int index)**
+IQL setTable(int index)
 
 </td>
 
@@ -367,7 +369,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL setInsertRows(String... rows)**
+IQL setInsertRows(String... rows)
 
 </td>
 
@@ -383,7 +385,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL insert(Object... data)**
+IQL insert(Object... data)
 
 </td>
 
@@ -399,7 +401,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL setUpdateRows(String... rows)**
+IQL setUpdateRows(String... rows)
 
 </td>
 
@@ -415,7 +417,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL update(Object... data)**
+IQL update(Object... data)
 
 </td>
 
@@ -431,7 +433,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL setUpsertRows(String... rows)**
+IQL setUpsertRows(String... rows)
 
 </td>
 
@@ -447,7 +449,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL upsert(Object... data)**
+IQL upsert(Object... data)
 
 </td>
 
@@ -463,7 +465,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL delete(****int** **id)**
+IQL delete(int id)
 
 </td>
 
@@ -479,7 +481,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL delete()**
+IQL delete()
 
 </td>
 
@@ -495,7 +497,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL createTable(String tableName, String... rows)**
+IQL createTable(String tableName, String... rows)
 
 </td>
 
@@ -511,7 +513,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL createTable(String tableName)**
+IQL createTable(String tableName)
 
 </td>
 
@@ -527,7 +529,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL addRow(String... rows)**
+IQL addRow(String... rows)
 
 </td>
 
@@ -543,7 +545,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL addRow(String row)**
+IQL addRow(String row)
 
 </td>
 
@@ -559,7 +561,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL select(String... rows)**
+IQL select(String... rows)
 
 </td>
 
@@ -575,7 +577,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL selectRaw(String select)**
+IQL selectRaw(String select)
 
 </td>
 
@@ -591,7 +593,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL openBracket()**
+IQL openBracket()
 
 </td>
 
@@ -607,7 +609,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL closeBracket()**
+IQL closeBracket()
 
 </td>
 
@@ -623,7 +625,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL where(String what, String operation, Object value)**
+IQL where(String what, String operation, Object value)
 
 </td>
 
@@ -645,7 +647,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL where(String what, String operation)**
+IQL where(String what, String operation)
 
 </td>
 
@@ -661,7 +663,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL whereId(int value)**
+IQL whereId(int value)
 
 </td>
 
@@ -677,7 +679,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL or()**
+IQL or()
 
 </td>
 
@@ -693,7 +695,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL and()**
+IQL and()
 
 </td>
 
@@ -709,7 +711,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL groupBy(String row, int tableIndex)**
+IQL groupBy(String row, int tableIndex)
 
 </td>
 
@@ -725,7 +727,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL groupBy(String row)**
+IQL groupBy(String row)
 
 </td>
 
@@ -741,7 +743,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL orderBy(String row, String type, int tableIndex)**
+IQL orderBy(String row, String type, int tableIndex)
 
 </td>
 
@@ -763,7 +765,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL orderBy(String row, int tableIndex)**
+IQL orderBy(String row, int tableIndex)
 
 </td>
 
@@ -779,7 +781,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL orderBy(String row, String type)**
+IQL orderBy(String row, String type)
 
 </td>
 
@@ -795,7 +797,7 @@ String filter(String in);
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL limit(int from, int to)**
+IQL limit(int from, int to)
 
 </td>
 
@@ -811,7 +813,7 @@ LIMIT с **from** по **to**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL limit(int limit)**
+IQL limit(int limit)
 
 </td>
 
@@ -827,7 +829,7 @@ LIMIT с **0** по **limit**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL join(int index1, String row1, int index2, String row2, String side, String type)**
+IQL join(int index1, String row1, int index2, String row2, String side, String type)
 
 </td>
 
@@ -843,7 +845,7 @@ LIMIT с **0** по **limit**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL join(int index1, String row1, int index2, String row2, String typeOrSide)**
+IQL join(int index1, String row1, int index2, String row2, String typeOrSide)
 
 </td>
 
@@ -859,7 +861,7 @@ LIMIT с **0** по **limit**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**IQL join(int index1, String row1, int index2, String row2)**
+IQL join(int index1, String row1, int index2, String row2)
 
 </td>
 
@@ -875,7 +877,7 @@ LIMIT с **0** по **limit**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**PreparedStatement getStatement()**
+PreparedStatement getStatement()
 
 </td>
 
@@ -891,7 +893,7 @@ LIMIT с **0** по **limit**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-<font color="#000000">**String getSQL()**
+String getSQL()
 
 </td>
 
