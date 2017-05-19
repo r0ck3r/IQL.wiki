@@ -989,7 +989,7 @@ String getSQL()
 
 SQL:
 
-    SELECT * FROM table1 WHERE table1.id = 11 AND (table1.name LIKE **'John%'** OR table1.name LIKE **'Michael%'**)
+    SELECT * FROM table1 WHERE table1.id = 11 AND (table1.name LIKE 'John%' OR table1.name LIKE 'Michael%')
 
 ### **Выборка определенных полей:**
 
