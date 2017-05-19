@@ -1,3 +1,10 @@
+<table>
+<tr><th>Содержание:</th></tr>
+<tr><td>[Цель создания](#%D0%A6%D0%B5%D0%BB%D1%8C-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F)</tr></td>
+
+</table>
+
+
 ## _**Цель создания**_
 Класс IQL был разработан для сокращения времени составления простых SQL запросов и минимизации риска ошибок синтаксиса
 
@@ -35,29 +42,36 @@
 ## _**Встроенные константы**_
 
 ### **Операции сравнения WHERE:**
+<table>
+<tr><td>EQUAL</td><td>"="</td></tr>
+<tr><td>NOT_EQUAL</td><td>"&lt;&gt;"</td></tr>
+<tr><td>MORE</td><td>">"</td></tr>
+<tr><td>MORENEQUAL</td><td>">="</td></tr>
+<tr><td>LESSNEQUAL</td><td>"<="</td></tr>
+<tr><td>LESS</td><td>"<"</td></tr>
+<tr><td>ISNULL</td><td>"isnull"</td></tr>
+<tr><td>ISNTNULL</td><td>"isntnull"</td></tr>
+<tr><td>LIKE</td><td>"like"</td></tr>
+</table>
 
-_**EQUAL** _= "=";  
-_**NOT**___**EQUAL**_<font color="#000000"> = "!=";  
-_**MORE**_<font color="#000000"> = ">";  
-_**MORENEQUAL**_<font color="#000000"> = ">=";  
-_**LESSNEQUAL**_<font color="#000000"> = "<=";  
-_**LESS**_<font color="#000000"> = "<";  
-_**ISNULL**_<font color="#000000"> = "isnull";  
-_**ISNTNULL**_<font color="#000000"> = "isntnull";  
-_**LIKE**_<font color="#000000"> = "like";  
+### **Направления для JOIN:**
+<table>
+<tr><td>JOIN_FULL </td><td> "full"</td></tr>
+<tr><td>JOIN_LEFT </td><td> "left"</td></tr> 
+<tr><td>JOIN_RIGHT </td><td> "right"</td></tr>
+</table>
 
-**Направления для JOIN:**  
-_**JOIN**_**_**_**FULL**_= "full";  
-_**JOIN**___**LEFT**_<font color="#000000"> = "left";  
-_**JOIN**___**RIGHT**_<font color="#000000"> = "right";  
+### **Типы JOIN:**
+<table>
+<tr><td>JOIN_OUTER </td><td> "outer"</td></tr>
+<tr><td>JOIN_INNER </td><td> "inner"</td></tr>
+</table>
 
-**Типы JOIN:**  
-_**JOIN**_**_**_**OUTER**_= "outer";  
-_**JOIN**___**INNER**_<font color="#000000"> = "inner";  
-
-**Направления сортировки:**  
-_**ASC**_= "asc";  
-_**DESC**_<font color="#000000"> = "desc";
+### **Направления сортировки:**
+<table>
+<tr><td> ASC </td><td> "asc"</td></tr>
+<tr><td> DESC </td><td> "desc"</td></tr>
+</table>
 
 ## _**Типы данных в запросах**_
 
