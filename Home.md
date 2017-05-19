@@ -17,6 +17,7 @@
    * [Условия](#Условия)
    * [Выборка определенных полей](#Выборка-определенных-полей)
    * [Объединение таблиц](#Объединение-таблиц)
+   * [Еще один пример простой выборки из двух таблиц](#Еще-один-пример-простой-выборки-из-двух-таблиц)
    * [Выборка из нескольких таблиц с LIMIT, GROUP BY и ORDER BY](#Выборка-из-нескольких-таблиц-с-limit-group-by-и-order-by)
    * [Создание таблиц](#Создание-таблиц)
    * [Вставка данных](#Вставка-данных)
@@ -388,7 +389,7 @@ IQL addTable(String... tables)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Добавление таблиц в запрос. Этот метод должен вызываться первым для всех запросов, кроме createTable()
+Добавление таблиц в запрос. Этот метод должен вызываться первым для всех запросов, кроме createTable(). Если добавлена только одна таблица, то она автоматически будет установлена активной. [Когда это бывает нужно?](#Еще-один-пример-простой-выборки-из-двух-таблиц)
 
 </td>
 
@@ -1051,6 +1052,29 @@ SQL:
     messages.text AS text
     FROM users
     JOIN messages ON users.id = messages.user_id
+
+### **Еще один пример простой выборки из двух таблиц**
+    IQL iql = new IQL(con);
+    iql.addTable("domains").select("subdomain subdomain", "domain domain").where("domain %s", IQL.ISNTNULL);
+    iql.addTable("orgs").select("org_name name", "org_address address").where("org_name %s", IQL.LIKE, "%организация%");
+    iql.join(2, "id", 1, "org_id");
+    String SQL = iql.getSQL();
+
+Здесь следует особо отметить то, что метод addTable() установит активной добавленную таблицу в том случае, когда добавляется только одна, иначе активная таблица не меняется, что бывает полезно при указании выбираемых полей сразу после добавления таблицы, как видно в этом примере (iql.addTable().select().where())
+
+Сгенерирует следующий код:
+
+    SELECT 
+    `domains`.`subdomain` AS `subdomain`, 
+    `domains`.`domain` AS `domain`, 
+    `orgs`.`org_name` AS `name`, 
+    `orgs`.`org_address` AS `address` 
+    FROM `orgs` 
+    JOIN `domains` ON `orgs`.`id` = `domains`.`org_id` 
+    WHERE 
+    `domains`.`domain` IS NOT NULL AND 
+    `orgs`.`org_name` LIKE '%организация%'
+
 
 ### **Выборка из нескольких таблиц с LIMIT, GROUP BY и ORDER BY**
 
