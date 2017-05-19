@@ -36,28 +36,28 @@
 
 ### **Операции сравнения WHERE:**
 
-_**EQUAL** _= **"="**;  
-_**NOT**___**EQUAL**_<font color="#000000"> = **"!="**;  
-_**MORE**_<font color="#000000"> = **">"**;  
-_**MORENEQUAL**_<font color="#000000"> = **">="**;  
-_**LESSNEQUAL**_<font color="#000000"> = **"<="**;  
-_**LESS**_<font color="#000000"> = **"<"**;  
-_**ISNULL**_<font color="#000000"> = **"isnull"**;  
-_**ISNTNULL**_<font color="#000000"> = **"isntnull"**;  
-_**LIKE**_<font color="#000000"> = **"like"**;  
+_**EQUAL** _= "=";  
+_**NOT**___**EQUAL**_<font color="#000000"> = "!=";  
+_**MORE**_<font color="#000000"> = ">";  
+_**MORENEQUAL**_<font color="#000000"> = ">=";  
+_**LESSNEQUAL**_<font color="#000000"> = "<=";  
+_**LESS**_<font color="#000000"> = "<";  
+_**ISNULL**_<font color="#000000"> = "isnull";  
+_**ISNTNULL**_<font color="#000000"> = "isntnull";  
+_**LIKE**_<font color="#000000"> = "like";  
 
 **Направления для JOIN:**  
-_**JOIN**_**_**_**FULL**_= **"full"**;  
-_**JOIN**___**LEFT**_<font color="#000000"> = **"left"**;  
-_**JOIN**___**RIGHT**_<font color="#000000"> = **"right"**;  
+_**JOIN**_**_**_**FULL**_= "full";  
+_**JOIN**___**LEFT**_<font color="#000000"> = "left";  
+_**JOIN**___**RIGHT**_<font color="#000000"> = "right";  
 
 **Типы JOIN:**  
-_**JOIN**_**_**_**OUTER**_= **"outer"**;  
-_**JOIN**___**INNER**_<font color="#000000"> = **"inner"**;  
+_**JOIN**_**_**_**OUTER**_= "outer";  
+_**JOIN**___**INNER**_<font color="#000000"> = "inner";  
 
 **Направления сортировки:**  
-_**ASC**_= **"asc"**;  
-_**DESC**_<font color="#000000"> = **"desc"**;
+_**ASC**_= "asc";  
+_**DESC**_<font color="#000000"> = "desc";
 
 ## _**Типы данных в запросах**_
 
@@ -913,16 +913,16 @@ String getSQL()
 
 ### **Простая выборка:**
 
-Connection con = DriverManager._getConnection_(**"url"**,**"login"**,**"password"**);
+Connection con = DriverManager._getConnection_("url","login","password");
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"table1"**);  
+IQL iql = new IQL(con);  
+iql.addTable("table1");  
 iql.select();  
 PreparedStatement st = iql.getStatement();
 
 Этот же код можно записать следующим образом:
 
-PreparedStatement st = **new** IQL(con).addTable(**"table1"**).select().getStatement();
+PreparedStatement st = new IQL(con).addTable("table1").select().getStatement();
 
 Этот код создаст объекст типа PreparedStatement с SQL кодом:
 
@@ -932,10 +932,10 @@ SELECT * FROM \`table1\`
 
 Простое условие:
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"table1"**);  
+IQL iql = new IQL(con);  
+iql.addTable("table1");  
 iql.select();  
-iql.where(**"id %i"**, IQL._**EQUAL**_, <font color="#0000ff">11);  
+iql.where("id %i", IQL._**EQUAL**_, <font color="#0000ff">11);  
 PreparedStatement st = iql.getStatement();
 
 Сгенерированный код:
@@ -944,12 +944,12 @@ SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` = <font color="#0000ff">11
 
 Сложное условие:
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"table1"**);  
+IQL iql = new IQL(con);  
+iql.addTable("table1");  
 iql.select();  
-iql.where(**"id %i"**, IQL._**EQUAL**_, <font color="#0000ff">11);  
+iql.where("id %i", IQL._**EQUAL**_, <font color="#0000ff">11);  
 iql.openBracket().  
-where(**"name %s"**, IQL._**LIKE**_, **"John%"**).or().where(**"name %s"**, IQL._**LIKE**_, **"Michael%"**).  
+where("name %s", IQL._**LIKE**_, "John%").or().where("name %s", IQL._**LIKE**_, "Michael%").  
 closeBracket();  
 PreparedStatement st = iql.getStatement();
 
@@ -959,9 +959,9 @@ SELECT * FROM \`table1\` WHERE \`table1\`.\`id\` = <font color="#0000ff">11 AND 
 
 ### **Выборка определенных полей:**
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"table1"**);  
-iql.select(**"id"**, **"name"**);  
+IQL iql = new IQL(con);  
+iql.addTable("table1");  
+iql.select("id", "name");  
 PreparedStatement st = iql.getStatement();  
 
 Сгенерирует следующий SQL-код:
@@ -970,13 +970,13 @@ SELECT \`table1\`.\`id\` AS \`table1_id\`, \`table1\`.\`name\` AS \`table1_name\
 
 Как видно из примера - указание полей для метода select() приводит к указанию в запросе псевдонимов полей при помощи AS в виде _**имятаблицы_имяполя**_. Это сделано для того, чтобы имена столбцов не накладывались друг на друга при объединении таблиц. Для указания собственного псевдонима для поля его нужно ввести через пробел после самого имени поля:
 
-iql.select(**"id id"**, **"name name"**);
+iql.select("id id", "name name");
 
 Например:
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"table1"**);  
-iql.select(**"id id"**, **"name username"**);  
+IQL iql = new IQL(con);  
+iql.addTable("table1");  
+iql.select("id id", "name username");  
 PreparedStatement st = iql.getStatement();
 
 Приведет к созданию следующего кода:
@@ -985,11 +985,11 @@ SELECT \`table1\`.\`id\` AS \`id\`, \`table1\`.\`name\` AS \`username\` FROM \`t
 
 ### **Объединение таблиц:**
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"users"**, **"messages"**);  
-iql.join(<font color="#0000ff">1, **"id"**, <font color="#0000ff">2, **"user_id"**);  
-iql.setTable(<font color="#0000ff">1).select(**"id user_id"**, **"login login"**);  
-iql.setTable(<font color="#0000ff">2).select(**"id message_id"**, **"date"**, **"text text"**);  
+IQL iql = new IQL(con);  
+iql.addTable("users", "messages");  
+iql.join(<font color="#0000ff">1, "id", <font color="#0000ff">2, "user_id");  
+iql.setTable(<font color="#0000ff">1).select("id user_id", "login login");  
+iql.setTable(<font color="#0000ff">2).select("id message_id", "date", "text text");  
 PreparedStatement st = iql.getStatement();
 
 Сгенерирует следующий код:
@@ -1012,15 +1012,15 @@ JOIN \`messages\` ON \`users\`.\`id\` = \`messages\`.\`user_id\`
 
 ### **Выборка из нескольких таблиц с LIMIT, GROUP BY и ORDER BY**
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"users"**,**"organisation_user"**,**"organisations"**);  
+IQL iql = new IQL(con);  
+iql.addTable("users","organisation_user","organisations");  
 //Номера таблиц 1 2 3  
-iql.join(<font color="#0000ff">1, **"id"**, <font color="#0000ff">2, **"user_id"**);  
-iql.join(<font color="#0000ff">2, **"organisation_id"**, <font color="#0000ff">3, **"id"**);  
-iql.setTable(<font color="#0000ff">1).select(**"login login"**).where(**"login %s"**, IQL._**LIKE**_, **"d0%"**);  
-iql.setTable(<font color="#0000ff">3).select(**"organisation_name orgname"**).where(**"type %i"**, **"="**, <font color="#0000ff">1);  
-iql.groupBy(**"organisation_name"**, <font color="#0000ff">3);  
-iql.orderBy(**"organisation_name"**, IQL._**DESC**_, <font color="#0000ff">3);  
+iql.join(<font color="#0000ff">1, "id", <font color="#0000ff">2, "user_id");  
+iql.join(<font color="#0000ff">2, "organisation_id", <font color="#0000ff">3, "id");  
+iql.setTable(<font color="#0000ff">1).select("login login").where("login %s", IQL._**LIKE**_, "d0%");  
+iql.setTable(<font color="#0000ff">3).select("organisation_name orgname").where("type %i", "=", <font color="#0000ff">1);  
+iql.groupBy("organisation_name", <font color="#0000ff">3);  
+iql.orderBy("organisation_name", IQL._**DESC**_, <font color="#0000ff">3);  
 iql.limit(<font color="#0000ff">10);  
 PreparedStatement ps = iql.getStatement();
 
@@ -1054,23 +1054,23 @@ LIMIT 0, 10
 
 Способ №1:
 
-PreparedStatement st = **new** IQL(con).createTable(**"mytable"**, **"name %s"**, **"date %d"**, **"desc %t"**, **"price %i"**).getStatement();
+PreparedStatement st = new IQL(con).createTable("mytable", "name %s", "date %d", "desc %t", "price %i").getStatement();
 
 Способ №2:
 
-IQL iql = **new** IQL(con);  
-iql.createTable(**"mytable"**);  
-iql.addRow(**"name %s"**, **"date %d"**, **"desc %t"**, **"price %i"**);  
+IQL iql = new IQL(con);  
+iql.createTable("mytable");  
+iql.addRow("name %s", "date %d", "desc %t", "price %i");  
 PreparedStatement st = iql.getStatement();
 
 Способ №3:
 
-IQL iql = **new** IQL(con);  
-iql.createTable(**"mytable"**);  
-iql.addRow(**"name %s"**);  
-iql.addRow(**"date %d"**);  
-iql.addRow(**"desc %t"**);  
-iql.addRow(**"price %i"**);  
+IQL iql = new IQL(con);  
+iql.createTable("mytable");  
+iql.addRow("name %s");  
+iql.addRow("date %d");  
+iql.addRow("desc %t");  
+iql.addRow("price %i");  
 PreparedStatement st = iql.getStatement();
 
 Приведет к генерации следующего SQL-кода:
@@ -1079,11 +1079,11 @@ CREATE TABLE \`mytable\`(\`id\` INTEGER PRIMARY KEY AUTO_INCREMENT, \`name\` VAR
 
 ### **Вставка данных:**
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"mytable"**);  
-iql.setInsertRows(**"name %s"**, **"register_date %d"**, **"level %i"**);  
-iql.insert(**"User1"**, **"17.05.2017"**, <font color="#0000ff">4);  
-iql.insert(**"User2"**, **"12.03.2016"**, <font color="#0000ff">5);  
+IQL iql = new IQL(con);  
+iql.addTable("mytable");  
+iql.setInsertRows("name %s", "register_date %d", "level %i");  
+iql.insert("User1", "17.05.2017", <font color="#0000ff">4);  
+iql.insert("User2", "12.03.2016", <font color="#0000ff">5);  
 Statement st = iql.getStatement();
 
 Сгенерирует следующий код:
@@ -1094,10 +1094,10 @@ INSERT INTO \`mytable\`(\`name\`, \`register_date\`, \`level\`) VALUES ('User1',
 
 ### **Обновление данных:**
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"organisations"**);  
-iql.setUpdateRows(**"name %s"**, **"address %s"**);  
-iql.update(**"New orgname"**, **"New address"**);  
+IQL iql = new IQL(con);  
+iql.addTable("organisations");  
+iql.setUpdateRows("name %s", "address %s");  
+iql.update("New orgname", "New address");  
 iql.whereId(<font color="#0000ff">112);  
 PreparedStatement ps = iql.getStatement();
 
@@ -1113,10 +1113,10 @@ UPDATE \`organisations\` SET \`name\` = 'New orgname', \`address\` = 'New addres
 
 Например, переделанный вариант предыдущего примера:
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"organisations"**);  
-iql.setUpsertRows(**"name %s"**, **"address %s"**);  
-iql.upsert(**"New orgname"**, **"New address"**);  
+IQL iql = new IQL(con);  
+iql.addTable("organisations");  
+iql.setUpsertRows("name %s", "address %s");  
+iql.upsert("New orgname", "New address");  
 iql.whereId(<font color="#0000ff">112);  
 PreparedStatement ps = iql.getStatement();
 
@@ -1126,10 +1126,10 @@ UPDATE \`organisations\` SET \`name\` = 'New orgname', \`address\` = 'New addres
 
 Однако, если не произведено вызова метода where(), либо whereId(), например:
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"organisations"**);  
-iql.setUpsertRows(**"name %s"**, **"address %s"**);  
-iql.upsert(**"New orgname"**, **"New address"**);  
+IQL iql = new IQL(con);  
+iql.addTable("organisations");  
+iql.setUpsertRows("name %s", "address %s");  
+iql.upsert("New orgname", "New address");  
 PreparedStatement ps = iql.getStatement();
 
 То будет сгенерирован SQL код для вставки данных:
@@ -1140,8 +1140,8 @@ INSERT INTO \`organisations\`(\`name\`, \`address\`) VALUES ('New orgname', 'New
 
 Удаление по id:
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"users"**);  
+IQL iql = new IQL(con);  
+iql.addTable("users");  
 iql.delete(<font color="#0000ff">12);  
 PreparedStatement ps = iql.getStatement();
 
@@ -1151,10 +1151,10 @@ DELETE FROM \`users\` WHERE \`users\`.\`id\` = 12
 
 Удаление по произвольному полю:
 
-IQL iql = **new** IQL(con);  
-iql.addTable(**"users"**);  
+IQL iql = new IQL(con);  
+iql.addTable("users");  
 iql.delete();  
-iql.where(**"login_date %d"**, IQL._**LESS**_, **"18.05.2015"**);  
+iql.where("login_date %d", IQL._**LESS**_, "18.05.2015");  
 PreparedStatement ps = iql.getStatement();
 
 Сгенерирует следующий код:
