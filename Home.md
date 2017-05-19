@@ -1196,7 +1196,7 @@ SQL:
 
 Сгенерирует следующий код:
 
-DELETE FROM users WHERE users.login_date < 1431896400
+    DELETE FROM users WHERE users.login_date < 1431896400
 
 Стоит отметить, что методы getStatement() и getSQL() для этого запроса могут выбросить исключение InsecureOperationException (RuntimeException), если не вызван ни один из методов where() или whereId()
 
