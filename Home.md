@@ -233,6 +233,28 @@ int, Date, либо String. В последнем случае String будет
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
 
+%f
+
+</td>
+
+<td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="215">
+
+FLOAT
+
+</td>
+
+<td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="1047">
+
+float, либо String
+
+</td>
+
+</tr>
+
+<tr valign="top">
+
+<td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="69">
+
 %b
 
 </td>
