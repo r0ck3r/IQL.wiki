@@ -1199,3 +1199,25 @@ SQL:
 DELETE FROM users WHERE users.login_date < 1431896400
 
 Стоит отметить, что методы getStatement() и getSQL() для этого запроса могут выбросить исключение InsecureOperationException (RuntimeException), если не вызван ни один из методов where() или whereId()
+
+### **Дополнительная фильтрация строк перед вставкой**
+Для дополнительной обработки строк в классе IQL предусмотрен функциональный интерфейс StringFilter и статические методы класса IQL:
+<table>
+<tr><td> setStringFilter(StringFilter sf) </td><td> предназначен для фильтрации строк типа %s перед вставкой </td></tr>
+<tr><td> setTextFilter(StringFilter sf) </td><td> предназначен для фильтрации строк типа %t перед вставкой </td></tr>
+</table>
+
+Предположим, перед нами стоит задача заменить HTML-теги HTML-последовательностями, например, знак &lt; заменить на &amp;lt;
+Для этого мы можем воспользоваться следующей конструкцией:
+
+    IQL.setStringFilter( (s) -> s.replace("&","&amp;").replace("<", "&lt;").replace(">","&gt;") );
+
+После чего все вставляемые в запрос строки типа %s будут обрабатываться этим способом:
+
+    IQL iql = new IQL(con);
+    iql.addTable("myvals");
+    iql.setInsertRows("price %f", "name %s");
+    iql.insert(3.22, "<h1>спички</h1>");
+
+Полученный SQL-код:
+    INSERT INTO `myvals`(`price`, `name`) VALUES (3.22, '&lt;h1&gt;спички&lt;/h1&gt;')
