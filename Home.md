@@ -1218,6 +1218,8 @@ DELETE FROM users WHERE users.login_date < 1431896400
     iql.addTable("myvals");
     iql.setInsertRows("price %f", "name %s");
     iql.insert(3.22, "<h1>спички</h1>");
+    String SQL = iql.getSQL();
 
 Полученный SQL-код:
+
     INSERT INTO `myvals`(`price`, `name`) VALUES (3.22, '&lt;h1&gt;спички&lt;/h1&gt;')
