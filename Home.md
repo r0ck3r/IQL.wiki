@@ -417,7 +417,7 @@ IQL setTable(int index)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL setInsertRows(String... rows)
+IQL setInsertFields(String... fields)
 
 </td>
 
@@ -439,7 +439,7 @@ IQL insert(Object... data)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Вставляет данные в столбцы, указанные методом setInsertRows(). Может вызываться многократно для вставки двух и более строк
+Вставляет данные в столбцы, указанные методом setInsertFields(). Может вызываться многократно для вставки двух и более строк
 
 </td>
 
@@ -449,7 +449,7 @@ IQL insert(Object... data)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL setUpdateRows(String... rows)
+IQL setUpdateFields(String... fields)
 
 </td>
 
@@ -471,7 +471,7 @@ IQL update(Object... data)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Вставляет данные в столбцы, указанные методом setUpdateRows();
+Вставляет данные в столбцы, указанные методом setUpdateFields();
 
 </td>
 
@@ -481,7 +481,7 @@ IQL update(Object... data)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL setUpsertRows(String... rows)
+IQL setUpsertFields(String... fields)
 
 </td>
 
@@ -503,7 +503,7 @@ IQL upsert(Object... data)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Вставляет, либо обновляет данные в столбцах, указанных методом setUpsertRows()
+Вставляет, либо обновляет данные в столбцах, указанных методом setUpsertFields()
 
 </td>
 
@@ -545,13 +545,13 @@ IQL delete()
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL createTable(String tableName, String... rows)
+IQL createTable(String tableName, String... fields)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Создает таблицу **tableName** со столбцами **rows**. **Имена столбцов указываются с типом данных**
+Создает таблицу **tableName** со столбцами **fields**. **Имена столбцов указываются с типом данных**
 
 </td>
 
@@ -577,7 +577,7 @@ IQL createTable(String tableName)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL addRow(String... rows)
+IQL addField(String... fields)
 
 </td>
 
@@ -593,7 +593,7 @@ IQL addRow(String... rows)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL addRow(String row)
+IQL addField(String field)
 
 </td>
 
@@ -609,7 +609,7 @@ IQL addRow(String row)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL select(String... rows)
+IQL select(String... fields)
 
 </td>
 
@@ -759,13 +759,13 @@ IQL and()
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL groupBy(String row, int tableIndex)
+IQL groupBy(String field, int tableIndex)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Группировка полученных данных по столбцу **row** таблицы под номером **tableIndex**
+Группировка полученных данных по столбцу **field** таблицы под номером **tableIndex**
 
 </td>
 
@@ -775,13 +775,13 @@ IQL groupBy(String row, int tableIndex)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL groupBy(String row)
+IQL groupBy(String field)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Группировка полученных данных по столбцу **row** активной таблицы
+Группировка полученных данных по столбцу **field** активной таблицы
 
 </td>
 
@@ -791,7 +791,7 @@ IQL groupBy(String row)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL orderBy(String row, String type, int tableIndex)
+IQL orderBy(String field, String type, int tableIndex)
 
 </td>
 
@@ -799,7 +799,7 @@ IQL orderBy(String row, String type, int tableIndex)
 
 Сортировка, где
 
-**row** - имя столбца, по которому осуществляется сортировка
+**field** - имя столбца, по которому осуществляется сортировка
 
 **type** - направление сортировки (константа, либо ее литеральное значение)
 
@@ -813,13 +813,13 @@ IQL orderBy(String row, String type, int tableIndex)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL orderBy(String row, int tableIndex)
+IQL orderBy(String field, int tableIndex)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Сортировка по полю **row** из таблицы под номером **tableIndex**
+Сортировка по полю **field** из таблицы под номером **tableIndex**
 
 </td>
 
@@ -829,13 +829,13 @@ IQL orderBy(String row, int tableIndex)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL orderBy(String row, String type)
+IQL orderBy(String field, String type)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Сортировка по полю **row** из активной таблицы в направлении **type**
+Сортировка по полю **field** из активной таблицы в направлении **type**
 
 </td>
 
@@ -877,13 +877,13 @@ LIMIT с **0** по **limit**
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL join(int index1, String row1, int index2, String row2, String side, String type)
+IQL join(int index1, String field1, int index2, String field2, String side, String type)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2** с направлением **side** и типом **type**, где **side** принимает значение одной из констант **IQL.**_**JOIN_LEFT**_, **IQL.**_**JOIN_RIGHT**_, **IQL**_**.JOIN_FULL**_, а **type** - значения констант **IQL.**_**INNER**_, либо **IQL.**_**OUTER**_
+Объединение таблиц по полю **field1** из таблицы под номером **index1** с полем **field2** из таблицы под номером **index2** с направлением **side** и типом **type**, где **side** принимает значение одной из констант **IQL.**_**JOIN_LEFT**_, **IQL.**_**JOIN_RIGHT**_, **IQL**_**.JOIN_FULL**_, а **type** - значения констант **IQL.**_**INNER**_, либо **IQL.**_**OUTER**_
 
 </td>
 
@@ -893,13 +893,13 @@ IQL join(int index1, String row1, int index2, String row2, String side, String t
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL join(int index1, String row1, int index2, String row2, String typeOrSide)
+IQL join(int index1, String field1, int index2, String field2, String typeOrSide)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2**, где **typeOrSide** принимает направление, либо тип объединения
+Объединение таблиц по полю **field1** из таблицы под номером **index1** с полем **field2** из таблицы под номером **index2**, где **typeOrSide** принимает направление, либо тип объединения
 
 </td>
 
@@ -909,13 +909,13 @@ IQL join(int index1, String row1, int index2, String row2, String typeOrSide)
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="745">
 
-IQL join(int index1, String row1, int index2, String row2)
+IQL join(int index1, String field1, int index2, String field2)
 
 </td>
 
 <td style="border: 1px solid #bdd6ee; padding: 0cm 0.19cm" width="639">
 
-Объединение таблиц по полю **row1** из таблицы под номером **index1** с полем **row2** из таблицы под номером **index2**
+Объединение таблиц по полю **field1** из таблицы под номером **index1** с полем **field2** из таблицы под номером **index2**
 
 </td>
 
@@ -1114,17 +1114,17 @@ SQL:
 
     IQL iql = new IQL(con);  
     iql.createTable("mytable");  
-    iql.addRow("name %s", "date %d", "desc %t", "price %i");  
+    iql.addField("name %s", "date %d", "desc %t", "price %i");  
     PreparedStatement st = iql.getStatement();
 
 Способ №3:
 
     IQL iql = new IQL(con);  
     iql.createTable("mytable");  
-    iql.addRow("name %s");  
-    iql.addRow("date %d");  
-    iql.addRow("desc %t");  
-    iql.addRow("price %i");  
+    iql.addField("name %s");  
+    iql.addField("date %d");  
+    iql.addField("desc %t");  
+    iql.addField("price %i");  
     PreparedStatement st = iql.getStatement();
 
 Приведет к генерации следующего SQL-кода:
@@ -1135,7 +1135,7 @@ SQL:
 
     IQL iql = new IQL(con);  
     iql.addTable("mytable");  
-    iql.setInsertRows("name %s", "register_date %d", "level %i");  
+    iql.setInsertFields("name %s", "register_date %d", "level %i");  
     iql.insert("User1", "17.05.2017", 4);  
     iql.insert("User2", "12.03.2016", 5);  
     Statement st = iql.getStatement();
@@ -1150,7 +1150,7 @@ SQL:
 
     IQL iql = new IQL(con);  
     iql.addTable("organisations");  
-    iql.setUpdateRows("name %s", "address %s");  
+    iql.setUpdateFields("name %s", "address %s");  
     iql.update("New orgname", "New address");  
     iql.whereId(112);  
     PreparedStatement ps = iql.getStatement();
@@ -1169,7 +1169,7 @@ SQL:
 
     IQL iql = new IQL(con);  
     iql.addTable("organisations");  
-    iql.setUpsertRows("name %s", "address %s");  
+    iql.setUpsertFields("name %s", "address %s");  
     iql.upsert("New orgname", "New address");  
     iql.whereId(112);  
     PreparedStatement ps = iql.getStatement();
@@ -1182,7 +1182,7 @@ SQL:
 
     IQL iql = new IQL(con);  
     iql.addTable("organisations");  
-    iql.setUpsertRows("name %s", "address %s");  
+    iql.setUpsertFields("name %s", "address %s");  
     iql.upsert("New orgname", "New address");  
     PreparedStatement ps = iql.getStatement();
 
@@ -1233,7 +1233,7 @@ SQL:
 
     IQL iql = new IQL(con);
     iql.addTable("myvals");
-    iql.setInsertRows("price %f", "name %s");
+    iql.setInsertFields("price %f", "name %s");
     iql.insert(3.22, "<h1>спички</h1>");
     String SQL = iql.getSQL();
 
